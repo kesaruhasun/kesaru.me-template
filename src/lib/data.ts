@@ -42,15 +42,15 @@ export const ARTICLES: Article[] = [
     content: `
 <h2>The Origin and Core Mission</h2>
 <p><strong><a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a></strong> is the company Inusha and I founded because we saw a massive problem that needed solving—not just with a single app, but with a whole new approach to automation. Initially, we're based right here in <strong>Sri Lanka</strong>, but the problems we solve are global.</p>
-<p>Our mission is now defined: <strong>Tekkeys is the Pantheon of Automation.</strong> We are the architects. We build the infrastructure, and we create <strong>AI Agentic Systems</strong> that act as intelligent partners to eliminate every repetitive task possible. When we talk about our agents, we mean it: <strong>we are the Gods creating the Gods.</strong></p>
-<p>But here’s the smart bit: As we build these complex systems, we've developed crucial, real-world expertise in advanced AI orchestration and reliable deployment. So, Tekkeys also operates as an <strong>AI Automation Agency</strong>. We leverage that deep, specialized knowledge to <strong>provide expert support and guidance</strong>—think of us as consultants who are actually <em>in the trenches</em> building complex AI solutions</p>
+<p>Our mission is now defined: <strong><a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a> is the Pantheon of Automation.</strong> We are the architects. We build the infrastructure, and we create <strong>AI Agentic Systems</strong> that act as intelligent partners to eliminate every repetitive task possible. When we talk about our agents, we mean it: <strong>we are the Gods creating the Gods.</strong></p>
+<p>But here’s the smart bit: As we build these complex systems, we've developed crucial, real-world expertise in advanced AI orchestration and reliable deployment. So, <a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a> also operates as an <strong>AI Automation Agency</strong>. We leverage that deep, specialized knowledge to <strong>provide expert support and guidance</strong>—think of us as consultants who are actually <em>in the trenches</em> building complex AI solutions</p>
 <p>We help others understand how to properly automate their toughest challenges. It's a dual mission: we build the future of AI automation, and we help local businesses integrate those solutions today.</p>
 
 <hr class="my-6 border-border" />
 
 <h3>Our Flagship Product: AutoPost</h3>
 <p>Our first massive venture is <strong><a href="https://autopost.tekkeys.com" target="_blank" rel="noopener noreferrer">AutoPost</a></strong>. This is our initial testament to our philosophy.</p>
-<p>AutoPost is an <strong>end-to-end AI Agentic System</strong> that proves our core belief. It takes the entire manual, chaotic content workflow off your desk:</p>
+<p><a href="https://autopost.tekkeys.com" target="_blank" rel="noopener noreferrer">AutoPost</a> is an <strong>end-to-end AI Agentic System</strong> that proves our core belief. It takes the entire manual, chaotic content workflow off your desk:</p>
 <ul>
     <li class="mb-2"><strong>The Agentic Difference:</strong> Our system automates the decision-making. It takes raw inputs, conducts a <strong>contextual conversation</strong> to refine the message, and performs autonomous quality control (like optimizing low-quality images).</li>
     <li class="mb-2"><strong>The LRL Moat:</strong> We ensured our system's divine power had local roots. We cracked the code on <strong>Low-Resource Languages (LRLs)</strong>, guaranteeing crucial <strong>cultural accuracy and linguistic fidelity</strong> in <strong>Sinhala and Tamil</strong> content—a level of nuance that no generic global platform can touch.</li>
@@ -160,6 +160,7 @@ export const EDUCATION: TimelineItem[] = [
 export const SOCIAL_LINKS: SocialLink[] = [
     { name: 'GitHub', url: 'https://github.com/kesaruhasun', icon: Github },
     { name: 'X (Twitter)', url: 'https://x.com/KesaruHasun', icon: Twitter },
+    { name: 'LinkedIn', url: 'https://www.linkedin.com/in/kesaruhasun/', icon: Linkedin },
     { name: 'Facebook', url: 'https://www.facebook.com/kesaruhasun', icon: Facebook },
     { name: 'Instagram', url: 'https://www.instagram.com/kesaruhasun/', icon: Instagram },
     { name: 'Dev.to', url: 'https://dev.to/kesaru_hasun', icon: Code },
