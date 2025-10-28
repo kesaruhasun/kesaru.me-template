@@ -3,7 +3,7 @@ import Link from 'next/link';
 import type { Project } from '@/types';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, MoreHorizontal } from 'lucide-react';
 import { getPlaceholderImage } from '@/lib/placeholder-images';
 
 type ProjectCardProps = {
@@ -12,6 +12,7 @@ type ProjectCardProps = {
 
 export function ProjectCard({ project }: ProjectCardProps) {
   const placeholder = getPlaceholderImage(project.imagePlaceholderId);
+  const isInternalLink = project.link.startsWith('/');
 
   return (
     <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 bg-card border border-border hover:border-primary/60 hover:shadow-lg hover:shadow-primary/10 group">
@@ -40,7 +41,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       </CardContent>
       <CardFooter className="p-6 pt-0">
         <Link href={project.link} className="font-semibold text-primary flex items-center group-hover:underline">
-            View Project
+            {isInternalLink ? 'More Info' : 'View Project'}
             <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
         </Link>
       </CardFooter>
