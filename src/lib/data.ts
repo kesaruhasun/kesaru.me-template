@@ -11,36 +11,12 @@ export const NAV_LINKS: NavLink[] = [
 
 export const PROJECTS: Project[] = [
   {
-    id: 'proj-1',
-    title: 'Project Nebula: A Data Visualization Tool',
-    description: 'A decentralized cloud storage solution using IPFS and blockchain technology to ensure data privacy and sovereignty.',
-    technologies: ['React', 'D3.js', 'Next.js', 'Firebase'],
-    link: '#',
-    imagePlaceholderId: 'project-1',
-  },
-  {
-    id: 'proj-2',
-    title: 'Code-Synth: AI-Powered Code Generator',
-    description: 'An AI-powered platform for predictive analytics in the financial markets, leveraging deep learning models.',
-    technologies: ['Python', 'GPT-3', 'React', 'Node.js'],
-    link: '#',
-    imagePlaceholderId: 'project-2',
-  },
-  {
-    id: 'proj-3',
-    title: 'Cyberspace Sentinel',
-    description: 'A real-time threat intelligence dashboard for cybersecurity professionals, providing actionable insights and visualizations.',
-    technologies: ['Vue.js', 'D3.js', 'Go', 'Elasticsearch'],
-    link: '#',
-    imagePlaceholderId: 'project-3',
-  },
-  {
-    id: 'proj-4',
-    title: 'Helios VR',
-    description: 'An immersive virtual reality experience for architectural visualization, allowing clients to walk through designs before construction.',
-    technologies: ['Unity', 'C#', 'Oculus SDK', 'Blender'],
-    link: '#',
-    imagePlaceholderId: 'project-4',
+    id: 'tekkeys-v1',
+    title: 'Tekkeys: Building the Future, Guiding the Present',
+    description: 'A dual-mission company focused on building specialized AI Agentic Systems and operating as an AI Automation Agency to help businesses integrate advanced solutions.',
+    technologies: ['AI', 'Automation', 'Consulting'],
+    link: 'https://tekkeys.com',
+    imagePlaceholderId: 'tekkeys-cover',
   },
 ];
 
