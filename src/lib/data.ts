@@ -110,8 +110,8 @@ export const EXPERIENCE: TimelineItem[] = [
   {
     date: 'Aug 2025 - Present',
     title: 'Co-founder / CEO / Chief AI Officer',
-    subtitle: 'Tekkeys (Pvt) Ltd',
-    description: 'The role of Kesaru Hasun is to drive the executive and strategic vision for <a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer" class="text-accent underline">Tekkeys</a>, securing its foundational credibility and partnerships while directing the development and monetization of the specialized <a href="https://autopost.tekkeys.com" target="_blank" rel="noopener noreferrer" class="text-accent underline">AutoPost AI Agentic System</a>.',
+    subtitle: '<a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a> (Pvt) Ltd',
+    description: 'The role of Kesaru Hasun is to drive the executive and strategic vision for <a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a>, securing its foundational credibility and partnerships while directing the development and monetization of the specialized <a href="https://autopost.tekkeys.com" target="_blank" rel="noopener noreferrer">AutoPost AI Agentic System</a>.',
   },
   {
     date: 'May 2024 - Present',
@@ -122,8 +122,8 @@ export const EXPERIENCE: TimelineItem[] = [
    {
     date: 'Apr 2024 - May 2024',
     title: 'IT Support Executive',
-    subtitle: 'NameBirth (Pvt) Ltd (register.lk)',
-    description: 'Provided on-site IT support, managed technical issues, and contributed to maintaining the company\'s infrastructure at <a href="https://register.lk" target="_blank" rel="noopener noreferrer" class="text-accent underline">register.lk</a>.',
+    subtitle: 'NameBirth (Pvt) Ltd (<a href="https://register.lk" target="_blank" rel="noopener noreferrer">register.lk</a>)',
+    description: 'Provided on-site IT support, managed technical issues, and contributed to maintaining the company\'s infrastructure at <a href="https://register.lk" target="_blank" rel="noopener noreferrer">register.lk</a>.',
   },
 ];
 
@@ -131,14 +131,14 @@ export const EDUCATION: TimelineItem[] = [
     {
     date: 'Ongoing',
     title: 'BSc (Hons) in Information Technology - AI Specialization',
-    subtitle: 'SLIIT, Kandy',
-    description: 'Currently an undergraduate student continuing my studies in Artificial Intelligence at <a href="https://www.sliit.lk/about/campuses-centers/kandy-uni/" target="_blank" rel="noopener noreferrer" class="text-accent underline">SLIIT Kandy uni</a>.',
+    subtitle: '<a href="https://www.sliit.lk/about/campuses-centers/kandy-uni/" target="_blank" rel="noopener noreferrer">SLIIT, Kandy</a>',
+    description: 'Currently an undergraduate student continuing my studies in Artificial Intelligence at <a href="https://www.sliit.lk/about/campuses-centers/kandy-uni/" target="_blank" rel="noopener noreferrer">SLIIT Kandy uni</a>.',
   },
   {
     date: 'First Year',
     title: 'BSc (Hons) in Information Technology - AI Specialization',
-    subtitle: 'SLIIT, Malabe',
-    description: 'Completed the first year of my degree at <a href="https://www.sliit.lk/" target="_blank" rel="noopener noreferrer" class="text-accent underline">SLIIT</a>, building a foundational understanding of AI and computer science.',
+    subtitle: '<a href="https://www.sliit.lk/" target="_blank" rel="noopener noreferrer">SLIIT, Malabe</a>',
+    description: 'Completed the first year of my degree at <a href="https://www.sliit.lk/" target="_blank" rel="noopener noreferrer">SLIIT</a>, building a foundational understanding of AI and computer science.',
   },
   {
     date: 'Grade 6-13',
