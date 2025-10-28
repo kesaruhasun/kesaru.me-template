@@ -3,7 +3,7 @@ import Link from 'next/link';
 import type { Project } from '@/types';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { ArrowRight, MoreHorizontal } from 'lucide-react';
+import { Button } from '@/components/ui/button';
 import { getPlaceholderImage } from '@/lib/placeholder-images';
 
 type ProjectCardProps = {
@@ -12,7 +12,6 @@ type ProjectCardProps = {
 
 export function ProjectCard({ project }: ProjectCardProps) {
   const placeholder = getPlaceholderImage(project.imagePlaceholderId);
-  const isInternalLink = project.link.startsWith('/');
 
   return (
     <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 bg-card border border-border hover:border-primary/60 hover:shadow-lg hover:shadow-primary/10 group">
@@ -39,11 +38,19 @@ export function ProjectCard({ project }: ProjectCardProps) {
           ))}
         </div>
       </CardContent>
-      <CardFooter className="p-6 pt-0">
-        <Link href={project.link} className="font-semibold text-primary flex items-center group-hover:underline">
-            {isInternalLink ? 'More Info' : 'View Project'}
-            <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-        </Link>
+      <CardFooter className="p-6 pt-0 flex items-center gap-4">
+        <Button asChild>
+            <Link href={project.link} target="_blank" rel="noopener noreferrer">
+                View Project
+            </Link>
+        </Button>
+        {project.articleLink && (
+            <Button asChild variant="secondary">
+                <Link href={project.articleLink}>
+                    More Info
+                </Link>
+            </Button>
+        )}
       </CardFooter>
     </Card>
   );

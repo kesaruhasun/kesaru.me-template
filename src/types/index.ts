@@ -9,6 +9,7 @@ export type Project = {
   description: string;
   technologies: string[];
   link: string;
+  articleLink?: string;
   imagePlaceholderId: string;
 };
 
