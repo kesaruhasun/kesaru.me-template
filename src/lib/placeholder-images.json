@@ -50,9 +50,9 @@
     },
     {
       "id": "about-hero",
-      "description": "Portrait of a person looking thoughtfully into the distance",
-      "imageUrl": "https://images.unsplash.com/photo-1613966561243-c6959a886009?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGhvdWdodGZ1bCUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTY0MTIzMXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "thoughtful portrait"
+      "description": "A portrait of Kesaru Hasun Dhanasinghe",
+      "imageUrl": "/images/kesaru_portrait.png",
+      "imageHint": "Kesaru portrait"
     }
   ]
 }
