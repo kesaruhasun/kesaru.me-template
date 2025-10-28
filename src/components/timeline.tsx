@@ -17,7 +17,7 @@ export function Timeline({ items }: TimelineProps) {
             <div className="flex-grow pt-1">
               <p className="text-xs text-muted-foreground mb-1">{item.date}</p>
               <h3 className="text-lg font-semibold text-primary-foreground">{item.title}</h3>
-              <p className="text-md font-medium text-muted-foreground mb-2">{item.subtitle}</p>
+              <p className="text-md font-medium text-foreground/90 mb-2">{item.subtitle}</p>
               <p className="text-foreground/80">{item.description}</p>
             </div>
           </div>
