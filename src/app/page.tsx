@@ -14,31 +14,33 @@ export default function Home() {
 
     return (
         <div className="space-y-24">
-            <section className="text-center py-20">
-                <h1 className="text-5xl md:text-7xl font-bold font-headline tracking-tight">Kesaru</h1>
-                <p className="mt-4 text-lg md:text-xl text-muted-foreground">
-                    <TypingAnimation text="Code, Create, Innovate" />
-                </p>
-                <div className="mt-8 flex justify-center gap-4">
-                    {SOCIAL_LINKS.map((social) => (
-                        <Button key={social.name} variant="outline" size="icon" asChild>
-                            <a href={social.url} target="_blank" rel="noopener noreferrer">
-                                <social.icon className="h-5 w-5" />
+            <section className="hero-background text-center py-20 rounded-lg overflow-hidden">
+                <div className="relative z-10">
+                    <h1 className="text-5xl md:text-7xl font-bold font-headline tracking-tight text-white">Kesaru</h1>
+                    <p className="mt-4 text-lg md:text-xl text-primary/90">
+                        <TypingAnimation text="Code, Create, Innovate" />
+                    </p>
+                    <div className="mt-8 flex justify-center gap-4">
+                        {SOCIAL_LINKS.map((social) => (
+                            <Button key={social.name} variant="outline" size="icon" asChild className="bg-white/10 border-white/20 text-white hover:bg-white/20">
+                                <a href={social.url} target="_blank" rel="noopener noreferrer">
+                                    <social.icon className="h-5 w-5" />
+                                </a>
+                            </Button>
+                        ))}
+                         <Button variant="outline" size="icon" asChild className="bg-white/10 border-white/20 text-white hover:bg-white/20">
+                            <a href="mailto:contact@kesaru.dev">
+                               <Mail className="h-5 w-5" />
                             </a>
                         </Button>
-                    ))}
-                     <Button variant="outline" size="icon" asChild>
-                        <a href="mailto:contact@kesaru.dev">
-                           <Mail className="h-5 w-5" />
-                        </a>
-                    </Button>
-                </div>
-                 <div className="mt-8 text-center">
-                    <Button asChild>
-                        <Link href="/about">
-                            More About Me <ArrowRight className="ml-2 h-4 w-4" />
-                        </Link>
-                    </Button>
+                    </div>
+                     <div className="mt-8 text-center">
+                        <Button asChild>
+                            <Link href="/about">
+                                More About Me <ArrowRight className="ml-2 h-4 w-4" />
+                            </Link>
+                        </Button>
+                    </div>
                 </div>
             </section>
 
