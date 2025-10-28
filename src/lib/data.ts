@@ -113,6 +113,12 @@ export const EXPERIENCE: TimelineItem[] = [
     subtitle: 'Remote',
     description: 'Focusing on UI modifications and building applications like barcode readers. I also work on personal projects, such as a fully automated system for social media content creation and posting, where AI handles everything from research to posting with my final consent.',
   },
+   {
+    date: 'Apr 2024 - May 2024',
+    title: 'IT Support Executive',
+    subtitle: 'NameBirth (Pvt) Ltd (register.lk)',
+    description: 'Provided on-site IT support, managed technical issues, and contributed to maintaining the company\'s infrastructure.',
+  },
 ];
 
 export const EDUCATION: TimelineItem[] = [
@@ -137,7 +143,7 @@ export const EDUCATION: TimelineItem[] = [
 ];
 
 export const SOCIAL_LINKS: SocialLink[] = [
-    { name: 'GitHub', url: '#', icon: Github }, // Assuming you will provide this
+    { name: 'GitHub', url: 'https://github.com/kesaruhasun', icon: Github },
     { name: 'X (Twitter)', url: 'https://x.com/KesaruHasun', icon: Twitter },
     { name: 'Facebook', url: 'https://www.facebook.com/kesaruhasun', icon: Facebook },
     { name: 'Instagram', url: 'https://www.instagram.com/kesaruhasun/', icon: Instagram },
