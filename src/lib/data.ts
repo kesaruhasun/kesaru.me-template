@@ -108,7 +108,7 @@ export const SKILLS: SkillCategory[] = [
 
 export const EXPERIENCE: TimelineItem[] = [
   {
-    date: 'May 2025- Aug 2025',
+    date: 'May 2024 - Present',
     title: 'Freelance Software Developer',
     subtitle: 'Remote',
     description: 'Focusing on UI modifications and building applications like barcode readers. I also work on personal projects, such as a fully automated system for social media content creation and posting, where AI handles everything from research to posting with my final consent.',
