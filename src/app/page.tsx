@@ -36,10 +36,6 @@ export default function Home() {
             </section>
             
             <section className="text-center">
-                <h2 className="text-3xl font-bold font-headline mb-4">Who am I?</h2>
-                <p className="max-w-2xl mx-auto text-lg text-muted-foreground mb-8">
-                    I'm an undergraduate AI student with a deep passion for automation. I believe there is nothing in this world that cannot be automated and I'm on a mission to prove it.
-                </p>
                 <Button asChild>
                     <Link href="/about">
                         More About Me <ArrowRight className="ml-2 h-4 w-4" />
