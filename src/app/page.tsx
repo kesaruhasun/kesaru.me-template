@@ -45,7 +45,7 @@ export default function Home() {
                  <div className="mt-8 text-center">
                     <Button asChild variant="ghost">
                         <Link href="/ventures">
-                            View All Ventures <ArrowRight className="ml-2 h-4 w-4" />
+                            View All Projects <ArrowRight className="ml-2 h-4 w-4" />
                         </Link>
                     </Button>
                 </div>
@@ -61,7 +61,7 @@ export default function Home() {
                 <div className="mt-8 text-center">
                     <Button asChild variant="ghost">
                         <Link href="/chronicles">
-                            Read All Chronicles <ArrowRight className="ml-2 h-4 w-4" />
+                            Read All Blog <ArrowRight className="ml-2 h-4 w-4" />
                         </Link>
                     </Button>
                 </div>
