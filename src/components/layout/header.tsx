@@ -42,10 +42,10 @@ const NavLink = ({ href, label }: { href: string, label: string }) => {
 export function Header() {
     const { toast } = useToast();
 
-    const handleSourceCodeClick = () => {
+    const handleTerminalModeClick = () => {
         toast({
-            title: "Source Code",
-            description: "You're already looking at it! This portfolio is open-source and was built with the help of an AI assistant.",
+            title: "Under Development",
+            description: "The terminal mode website is currently under development with more features.",
         });
     };
 
@@ -64,7 +64,7 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
-            <Button variant="outline" size="icon" onClick={handleSourceCodeClick}>
+            <Button variant="outline" size="icon" onClick={handleTerminalModeClick}>
                 <CodeXml className="h-5 w-5" />
             </Button>
           <div className="md:hidden">
