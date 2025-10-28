@@ -1,5 +1,5 @@
 import type { NavLink, Project, Article, SkillCategory, TimelineItem, SocialLink } from '@/types';
-import { Github, Twitter, Linkedin } from 'lucide-react';
+import { Github, Twitter, Linkedin, Instagram, Facebook, Code } from 'lucide-react';
 
 export const NAV_LINKS: NavLink[] = [
   { href: '/', label: 'nexus' },
@@ -89,102 +89,57 @@ In today's fast-paced digital world, user experience is paramount. A slow-loadin
 We'll explore each of these techniques with practical code examples and performance benchmarks.
     `,
   },
-  {
-    slug: 'building-a-neural-network-from-scratch',
-    title: 'Building a Neural Network from Scratch',
-    excerpt: 'Principles and best practices for designing robust, scalable, and developer-friendly APIs.',
-    date: '2024-08-01',
-    category: 'Architecture',
-    tags: ['API', 'REST', 'GraphQL', 'System Design'],
-    imagePlaceholderId: 'article-3',
-    content: `
-## The Backbone of Modern Applications
-
-APIs are the connective tissue of the digital world, enabling applications to communicate and share data. A well-designed API can accelerate development and foster a vibrant ecosystem. A poorly designed one can become a bottleneck and a source of frustration.
-
-### REST vs. GraphQL: A Comparison
-
-*   **REST (Representational State Transfer):** A mature, resource-oriented architectural style that has been the standard for years. It's built on standard HTTP methods and is widely understood.
-*   **GraphQL:** A query language for APIs that allows clients to request exactly the data they need, and nothing more. This can lead to more efficient data fetching and improved performance.
-
-This post will guide you through the principles of good API design, helping you choose the right approach for your next project.
-    `,
-  },
-  {
-    slug: 'ethical-ai-navigating-the-new-frontier',
-    title: 'Ethical AI: Navigating the New Frontier',
-    excerpt: 'As artificial intelligence becomes more powerful, the ethical implications demand our attention.',
-    date: '2023-07-20',
-    category: 'AI',
-    tags: ['AI', 'Ethics', 'Technology', 'Society'],
-    imagePlaceholderId: 'article-4',
-    content: `
-## With Great Power Comes Great Responsibility
-
-Artificial intelligence is no longer science fiction; it's a part of our daily lives. From recommendation algorithms to autonomous vehicles, AI is transforming industries and society. However, this rapid advancement brings with it a host of ethical challenges.
-
-### Key Ethical Considerations in AI
-
-*   **Bias:** AI models trained on biased data can perpetuate and even amplify existing societal inequalities.
-*   **Transparency:** The "black box" nature of some complex models makes it difficult to understand their decision-making processes.
-*   **Accountability:** When an AI system makes a mistake, who is responsible?
-
-We must proactively address these issues to ensure that AI is developed and deployed in a way that benefits all of humanity.
-    `,
-  },
 ];
 
 export const SKILLS: SkillCategory[] = [
   {
     title: 'Languages',
-    skills: ['JavaScript', 'TypeScript', 'Python', 'Solidity', 'Go', 'HTML/CSS'],
+    skills: ['Python', 'Java', 'JavaScript', 'TypeScript', 'PHP', 'HTML/CSS'],
   },
   {
-    title: 'Frameworks & Libraries',
-    skills: ['React', 'Next.js', 'Node.js', 'Vue.js', 'Express', 'TensorFlow', 'ethers.js'],
+    title: 'Frameworks & Tools',
+    skills: ['React', 'Node.js', 'Next.js', 'MERN Stack', 'Selenium', 'Git & GitHub'],
   },
   {
-    title: 'Databases & Storage',
-    skills: ['PostgreSQL', 'MongoDB', 'Firebase', 'Elasticsearch', 'IPFS'],
-  },
-  {
-    title: 'Platforms & Tools',
-    skills: ['Docker', 'Kubernetes', 'Google Cloud', 'Vercel', 'Git', 'Figma'],
+    title: 'Expertise',
+    skills: ['GenAI', 'Machine Learning', 'Automation', 'Problem Solving', 'Linux/Terminal', 'DevOps'],
   },
 ];
 
 export const EXPERIENCE: TimelineItem[] = [
   {
-    date: '2020 - Present',
-    title: 'Lead Architect',
-    subtitle: 'Innovate Corp.',
-    description: 'Led the design and development of scalable, high-performance web applications. Architected microservices-based systems on GCP and Kubernetes. Mentored a team of 10+ engineers.',
-  },
-  {
-    date: '2018 - 2020',
-    title: 'Senior Software Engineer',
-    subtitle: 'Tech Solutions Inc.',
-    description: 'Developed full-stack features for a flagship SaaS product using React and Node.js. Improved application performance by 30% through targeted optimizations.',
-  },
-  {
-    date: '2016 - 2018',
-    title: 'Software Engineer',
-    subtitle: 'Digital Creations',
-    description: 'Built and maintained client websites and e-commerce platforms. Gained expertise in frontend development and user experience design.',
+    date: 'Current',
+    title: 'Freelance Software Developer',
+    subtitle: 'Remote',
+    description: 'Focusing on UI modifications and building applications like barcode readers. I also work on personal projects, such as a fully automated system for social media content creation and posting, where AI handles everything from research to posting with my final consent.',
   },
 ];
 
 export const EDUCATION: TimelineItem[] = [
+    {
+    date: 'Ongoing',
+    title: 'BSc (Hons) in Information Technology - AI Specialization',
+    subtitle: 'SLIIT, Kandy',
+    description: 'Currently an undergraduate student continuing my studies in Artificial Intelligence.',
+  },
   {
-    date: '2012 - 2016',
-    title: 'B.S. in Computer Science',
-    subtitle: 'University of Technology',
-    description: 'Graduated with honors. Focused on artificial intelligence and distributed systems. President of the University Coding Club.',
+    date: 'First Year',
+    title: 'BSc (Hons) in Information Technology - AI Specialization',
+    subtitle: 'SLIIT, Malabe',
+    description: 'Completed the first year of my degree, building a foundational understanding of AI and computer science.',
+  },
+  {
+    date: 'Grade 6-13',
+    title: 'GCE A/Levels - Physical Science Stream',
+    subtitle: 'Mahinda Rajapaksha College, Homagama',
+    description: 'Completed my secondary education, focusing on mathematics and physical sciences.',
   },
 ];
 
 export const SOCIAL_LINKS: SocialLink[] = [
-    { name: 'GitHub', url: '#', icon: Github },
-    { name: 'Twitter', url: '#', icon: Twitter },
-    { name: 'LinkedIn', url: '#', icon: Linkedin },
+    { name: 'GitHub', url: '#', icon: Github }, // Assuming you will provide this
+    { name: 'X (Twitter)', url: 'https://x.com/KesaruHasun', icon: Twitter },
+    { name: 'Facebook', url: 'https://www.facebook.com/kesaruhasun', icon: Facebook },
+    { name: 'Instagram', url: 'https://www.instagram.com/kesaruhasun/', icon: Instagram },
+    { name: 'Dev.to', url: 'https://dev.to/kesaru_hasun', icon: Code },
 ];

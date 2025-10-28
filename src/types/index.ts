@@ -30,7 +30,7 @@ export type SkillCategory = {
 
 export type TimelineItem = {
   date: string;
-  title: string;
+  title:string;
   subtitle: string;
   description: string;
 };

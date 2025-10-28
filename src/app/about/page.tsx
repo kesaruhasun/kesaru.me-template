@@ -12,14 +12,22 @@ export default function AboutPage() {
       <section id="summary" className="grid md:grid-cols-2 gap-12 items-center">
         <div className="space-y-4">
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-primary font-headline">
-            About Kesaru
+            About Me
           </h1>
           <p className="text-lg text-muted-foreground">
-            A software architect with a passion for building robust, scalable systems and elegant user experiences.
+            I'm Kesaru Hasun Dhanasinghe, an undergraduate AI student with a deep passion for automation.
           </p>
-          <p className="text-foreground/80">
-            With over a decade of experience in the tech industry, I specialize in full-stack development, cloud infrastructure, and leading high-performing engineering teams. My approach is rooted in a deep understanding of computer science principles, combined with a pragmatic drive to deliver value and solve complex problems. I'm endlessly curious about the future of technology, particularly in the realms of artificial intelligence and decentralized systems.
-          </p>
+          <div className="text-foreground/80 space-y-4">
+            <p>
+              I believe there is nothing in this world that cannot be automated. My supreme goal is to create fully automated companies, enabling "SOLO-preneurs" supported by AI agents that handle every task and sub-task.
+            </p>
+            <p>
+              I'm a "really good problem solver" at heart—the core of being an engineer. My skills are a reflection of my philosophy: I learn what's necessary to get the job done. This has led me through Python, Generative AI, web technologies, and the depths of the Linux terminal.
+            </p>
+             <p>
+              Inspired by thinkers like Elon Musk and characters like Sherlock Holmes' Mycroft, I'm driven to solve larger problems and build systems that are efficient, autonomous, and intelligent.
+            </p>
+          </div>
         </div>
         <div className="relative aspect-square rounded-lg overflow-hidden">
              <Image
