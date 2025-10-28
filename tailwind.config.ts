@@ -10,9 +10,9 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['"Source Code Pro"', 'monospace'],
-        headline: ['"Source Code Pro"', 'monospace'],
-        code: ['"Source Code Pro"', 'monospace'],
+        body: ['var(--font-body)', 'sans-serif'],
+        headline: ['var(--font-headline)', 'monospace'],
+        code: ['var(--font-headline)', 'monospace'],
       },
       colors: {
         background: 'hsl(var(--background))',

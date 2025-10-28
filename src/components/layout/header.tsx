@@ -2,21 +2,19 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Code, PanelLeft, Sun, Moon } from 'lucide-react';
+import { Code, PanelLeft } from 'lucide-react';
 import { NAV_LINKS } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Switch } from '../ui/switch';
-import { Label } from '../ui/label';
 
 const Logo = () => (
   <Link href="/" className="flex items-center gap-2 group">
-    <div className="p-2 bg-primary/20 text-primary rounded-lg group-hover:bg-primary/30 transition-colors">
+    <div className="text-primary rounded-lg transition-colors">
       <Code className="h-6 w-6" />
     </div>
     <span className="text-xl font-bold tracking-tight text-foreground group-hover:text-primary transition-colors font-headline">
-      Kesaru
+      Kesaru&gt;
     </span>
   </Link>
 );
@@ -29,13 +27,13 @@ const NavLink = ({ href, label }: { href: string, label: string }) => {
     <Link
       href={href}
       className={cn(
-        'px-3 py-2 rounded-md text-sm font-medium transition-colors',
+        'px-3 py-2 rounded-md text-sm font-medium transition-colors font-code',
         isActive
-          ? 'text-primary bg-primary/10'
+          ? 'text-primary'
           : 'text-muted-foreground hover:text-foreground'
       )}
     >
-      {label}
+      ./{label.toLowerCase()}
     </Link>
   );
 };
@@ -50,16 +48,14 @@ export function Header() {
         
         <nav className="hidden md:flex items-center gap-4">
           {NAV_LINKS.map((link) => (
-            <NavLink key={link.href} href={link.href} label={link.label} />
+             link.label !== 'Nexus' && <NavLink key={link.href} href={link.href} label={link.label} />
           ))}
         </nav>
 
         <div className="flex items-center gap-4">
-          <div className="hidden sm:flex items-center gap-2">
-            <Label htmlFor="view-mode-toggle" className="text-sm text-muted-foreground">GUI</Label>
-            <Switch id="view-mode-toggle" disabled aria-label="Toggle view mode" />
-            <Label htmlFor="view-mode-toggle" className="text-sm text-muted-foreground">CLI</Label>
-          </div>
+          <Button variant="outline" className="bg-accent/80 hover:bg-accent text-accent-foreground border-accent font-bold">
+            [GUI View]
+          </Button>
           <div className="md:hidden">
             <Sheet>
               <SheetTrigger asChild>

@@ -2,27 +2,27 @@ import type { NavLink, Project, Article, SkillCategory, TimelineItem, SocialLink
 import { Github, Twitter, Linkedin } from 'lucide-react';
 
 export const NAV_LINKS: NavLink[] = [
-  { href: '/', label: 'Nexus' },
-  { href: '/ventures', label: 'Ventures' },
-  { href: '/chronicles', label: 'Chronicles' },
-  { href: '/about', label: 'About' },
-  { href: '/beacon', label: 'Beacon' },
+  { href: '/', label: 'nexus' },
+  { href: '/ventures', label: 'ventures' },
+  { href: '/chronicles', label: 'chronicles' },
+  { href: '/about', label: 'about' },
+  { href: '/beacon', label: 'contact' },
 ];
 
 export const PROJECTS: Project[] = [
   {
     id: 'proj-1',
-    title: 'Project Nebula',
+    title: 'Project Nebula: A Data Visualization Tool',
     description: 'A decentralized cloud storage solution using IPFS and blockchain technology to ensure data privacy and sovereignty.',
-    technologies: ['React', 'Next.js', 'Solidity', 'IPFS', 'Firebase'],
+    technologies: ['React', 'D3.js', 'Next.js', 'Firebase'],
     link: '#',
     imagePlaceholderId: 'project-1',
   },
   {
     id: 'proj-2',
-    title: 'QuantumLeap AI',
+    title: 'Code-Synth: AI-Powered Code Generator',
     description: 'An AI-powered platform for predictive analytics in the financial markets, leveraging deep learning models.',
-    technologies: ['Python', 'TensorFlow', 'React', 'Node.js', 'PostgreSQL'],
+    technologies: ['Python', 'GPT-3', 'React', 'Node.js'],
     link: '#',
     imagePlaceholderId: 'project-2',
   },
@@ -46,10 +46,10 @@ export const PROJECTS: Project[] = [
 
 export const ARTICLES: Article[] = [
   {
-    slug: 'the-future-of-decentralized-web',
-    title: 'The Future of the Decentralized Web',
+    slug: 'demystifying-quantum-entanglement',
+    title: 'Demystifying Quantum Entanglement',
     excerpt: 'Exploring the shift from centralized platforms to a more open, user-controlled internet.',
-    date: '2023-10-26',
+    date: '2024-10-26',
     category: 'Technology',
     tags: ['Web3', 'Blockchain', 'Decentralization'],
     imagePlaceholderId: 'article-1',
@@ -68,10 +68,10 @@ This article delves into the core technologies powering this movement, from bloc
     `,
   },
   {
-    slug: 'mastering-react-performance',
-    title: 'Mastering React Performance Optimization',
+    slug: 'the-future-of-decentralized-ai',
+    title: 'The Future of Decentralized AI',
     excerpt: 'A deep dive into techniques for building blazing-fast React applications.',
-    date: '2023-09-15',
+    date: '2024-09-15',
     category: 'Development',
     tags: ['React', 'Performance', 'JavaScript'],
     imagePlaceholderId: 'article-2',
@@ -90,10 +90,10 @@ We'll explore each of these techniques with practical code examples and performa
     `,
   },
   {
-    slug: 'the-art-of-api-design',
-    title: 'The Art of API Design: From REST to GraphQL',
+    slug: 'building-a-neural-network-from-scratch',
+    title: 'Building a Neural Network from Scratch',
     excerpt: 'Principles and best practices for designing robust, scalable, and developer-friendly APIs.',
-    date: '2023-08-01',
+    date: '2024-08-01',
     category: 'Architecture',
     tags: ['API', 'REST', 'GraphQL', 'System Design'],
     imagePlaceholderId: 'article-3',
