@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Code, PanelLeft } from 'lucide-react';
+import { Code, PanelLeft, CodeXml } from 'lucide-react';
 import { NAV_LINKS } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
@@ -10,16 +10,16 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const Logo = () => (
   <Link href="/" className="flex items-center gap-2 group">
-    <div className="text-primary rounded-lg transition-colors">
-      <Code className="h-6 w-6" />
+    <div className="text-primary rounded-lg transition-colors p-1.5 bg-primary/10">
+      <Code className="h-5 w-5" />
     </div>
     <span className="text-xl font-bold tracking-tight text-foreground group-hover:text-primary transition-colors font-headline">
-      Kesaru&gt;
+      Kesaru
     </span>
   </Link>
 );
 
-const NavLink = ({ href, label }: { href: string, label: string }) => {
+const NavLink = ({ href, label, projects, articles }: { href: string, label: string, projects?: boolean, articles?: boolean }) => {
   const pathname = usePathname();
   const isActive = pathname === href;
 
@@ -27,13 +27,15 @@ const NavLink = ({ href, label }: { href: string, label: string }) => {
     <Link
       href={href}
       className={cn(
-        'px-3 py-2 rounded-md text-sm font-medium transition-colors font-code',
+        'px-3 py-2 rounded-md text-sm font-medium transition-colors',
         isActive
           ? 'text-primary'
           : 'text-muted-foreground hover:text-foreground'
       )}
     >
-      ./{label.toLowerCase()}
+      {label}
+      {projects && <span className="text-muted-foreground/50 ml-1.5">(Projects)</span>}
+      {articles && <span className="text-muted-foreground/50 ml-1.5">(Articles)</span>}
     </Link>
   );
 };
@@ -47,12 +49,16 @@ export function Header() {
         </div>
         
         <nav className="hidden md:flex items-center gap-4">
-          {NAV_LINKS.map((link) => (
-             link.label !== 'Nexus' && <NavLink key={link.href} href={link.href} label={link.label} />
-          ))}
+            <NavLink href="/" label="Nexus (Home)" />
+            <NavLink href="/ventures" label="Ventures" projects />
+            <NavLink href="/chronicles" label="Chronicles" articles />
+            <NavLink href="/about" label="Profile (About)" />
         </nav>
 
         <div className="flex items-center gap-4">
+            <Button variant="outline" size="icon">
+                <CodeXml className="h-5 w-5" />
+            </Button>
           <div className="md:hidden">
             <Sheet>
               <SheetTrigger asChild>
