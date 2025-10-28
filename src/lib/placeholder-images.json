@@ -7,6 +7,12 @@
       "imageHint": "Tekkeys logo"
     },
     {
+      "id": "autopost-cover",
+      "description": "Preview of the AutoPost application interface.",
+      "imageUrl": "https://autopost.tekkeys.com/autopost_preview.png",
+      "imageHint": "AutoPost interface"
+    },
+    {
       "id": "article-1",
       "description": "Person writing in a journal",
       "imageUrl": "https://images.unsplash.com/photo-1612907527100-f02bb2b26b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3cml0aW5nJTIwam91cm5hbHxlbnwwfHx8fDE3NjE2Mjk3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
