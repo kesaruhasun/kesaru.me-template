@@ -33,14 +33,13 @@ export default function Home() {
                         </a>
                     </Button>
                 </div>
-            </section>
-            
-            <section className="text-center">
-                <Button asChild>
-                    <Link href="/about">
-                        More About Me <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
-                </Button>
+                 <div className="mt-8 text-center">
+                    <Button asChild>
+                        <Link href="/about">
+                            More About Me <ArrowRight className="ml-2 h-4 w-4" />
+                        </Link>
+                    </Button>
+                </div>
             </section>
 
             <section>
