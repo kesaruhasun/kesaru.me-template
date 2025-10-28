@@ -18,7 +18,10 @@ export function Timeline({ items }: TimelineProps) {
               <p className="text-xs text-muted-foreground mb-1">{item.date}</p>
               <h3 className="text-lg font-semibold text-primary-foreground">{item.title}</h3>
               <p className="text-md font-medium text-foreground/90 mb-2">{item.subtitle}</p>
-              <p className="text-foreground/80">{item.description}</p>
+              <div
+                className="text-foreground/80 prose prose-invert prose-p:m-0 prose-a:text-accent prose-a:transition-colors hover:prose-a:text-accent/80"
+                dangerouslySetInnerHTML={{ __html: item.description }}
+              />
             </div>
           </div>
         ))}
