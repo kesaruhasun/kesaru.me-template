@@ -64,8 +64,8 @@ export default function ArticlePage({ params }: ArticlePageProps) {
 
       <div
         className="prose prose-invert prose-lg max-w-none 
-                   prose-h2:text-2xl prose-h2:font-bold prose-h2:text-primary prose-h2:font-headline
-                   prose-h3:text-xl prose-h3:font-bold prose-h3:text-primary prose-h3:font-headline
+                   prose-headings:text-primary prose-headings:font-headline prose-headings:font-bold
+                   prose-h2:text-3xl prose-h3:text-2xl prose-h4:text-xl
                    prose-a:text-accent prose-a:transition-colors hover:prose-a:text-accent/80
                    prose-strong:text-primary-foreground
                    prose-blockquote:border-l-primary prose-blockquote:text-muted-foreground
