@@ -23,7 +23,6 @@
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
     --ring: 132 83% 85%;
-    --radius: 0.5rem;
   }
 
   .dark {
@@ -55,5 +54,6 @@
   }
   body {
     @apply bg-background text-foreground;
+    background-image: radial-gradient(ellipse at top, hsl(var(--primary) / 0.1), transparent 60%);
   }
 }
