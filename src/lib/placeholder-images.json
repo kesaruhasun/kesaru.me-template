@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "Abstract network visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1624965439943-09e0238644e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNobm9sb2d5JTIwbmV0d29ya3xlbnwwfHx8fDE3NjE1MzkxNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "technology network"
+    },
+    {
+      "id": "project-2",
+      "description": "Futuristic user interface design",
+      "imageUrl": "https://images.unsplash.com/photo-1720962158903-191e054846d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmdXR1cmlzdGljJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2MTYxNTA4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic interface"
+    },
+    {
+      "id": "project-3",
+      "description": "Code on a dark screen",
+      "imageUrl": "https://images.unsplash.com/photo-1529429612779-c8e40ef2f36d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc2MTYyNTAwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "project-4",
+      "description": "Server room with glowing lights",
+      "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzZXJ2ZXIlMjByb29tfGVufDB8fHx8MTc2MTU3ODU2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "server room"
+    },
+    {
+      "id": "article-1",
+      "description": "Person writing in a journal",
+      "imageUrl": "https://images.unsplash.com/photo-1612907527100-f02bb2b26b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3cml0aW5nJTIwam91cm5hbHxlbnwwfHx8fDE3NjE2Mjk3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "writing journal"
+    },
+    {
+      "id": "article-2",
+      "description": "Close-up of a keyboard",
+      "imageUrl": "https://images.unsplash.com/photo-1698080054260-511e9cbcdc05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxrZXlib2FyZCUyMGNsb3NlfGVufDB8fHx8MTc2MTYxODIzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "keyboard close"
+    },
+    {
+      "id": "article-3",
+      "description": "A book open on a desk",
+      "imageUrl": "https://images.unsplash.com/photo-1598369626023-65bce3f9698e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib29rJTIwZGVza3xlbnwwfHx8fDE3NjE2NDEyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book desk"
+    },
+    {
+      "id": "article-4",
+      "description": "Lightbulb with ideas floating around",
+      "imageUrl": "https://images.unsplash.com/photo-1481761358943-130ed63403a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aWRlYSUyMGxpZ2h0YnVsYnxlbnwwfHx8fDE3NjE2NDEyMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "idea lightbulb"
+    },
+    {
+      "id": "about-hero",
+      "description": "Portrait of a person looking thoughtfully into the distance",
+      "imageUrl": "https://images.unsplash.com/photo-1613966561243-c6959a886009?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGhvdWdodGZ1bCUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTY0MTIzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thoughtful portrait"
+    }
+  ]
 }

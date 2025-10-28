@@ -1,0 +1,25 @@
+import { ArticleCard } from '@/components/article-card';
+import { ARTICLES } from '@/lib/data';
+
+export default function ChroniclesPage() {
+  return (
+    <div className="space-y-12">
+      <header className="text-center space-y-4">
+        <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-primary font-headline">
+          Chronicles
+        </h1>
+        <p className="max-w-2xl mx-auto text-lg text-muted-foreground">
+          Thoughts on technology, design, and the future. A log of ideas, experiments, and reflections.
+        </p>
+      </header>
+      
+      <section>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {ARTICLES.map((article) => (
+            <ArticleCard key={article.slug} article={article} />
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}
