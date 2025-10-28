@@ -13,8 +13,8 @@ export default function Home() {
     const recentChronicles = ARTICLES.slice(0, 2);
 
     return (
-        <div className="space-y-24">
-            <section className="text-center py-20 rounded-lg bg-card">
+        <div className="space-y-16">
+            <section className="text-center py-20">
                 <div>
                     <h1 className="text-5xl md:text-7xl font-bold font-headline tracking-tight text-white">Kesaru</h1>
                     <p className="mt-4 text-lg md:text-xl text-primary/90">
