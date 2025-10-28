@@ -2,11 +2,11 @@ import type { NavLink, Project, Article, SkillCategory, TimelineItem, SocialLink
 import { Github, Twitter, Linkedin, Instagram, Facebook, Code } from 'lucide-react';
 
 export const NAV_LINKS: NavLink[] = [
-  { href: '/', label: 'nexus' },
-  { href: '/ventures', label: 'ventures' },
-  { href: '/chronicles', label: 'chronicles' },
-  { href: '/about', label: 'about' },
-  { href: '/beacon', label: 'contact' },
+  { href: '/', label: 'Home' },
+  { href: '/ventures', label: 'Projects' },
+  { href: '/chronicles', label: 'Blog' },
+  { href: '/about', label: 'About' },
+  { href: '/beacon', label: 'Contact' },
 ];
 
 export const PROJECTS: Project[] = [

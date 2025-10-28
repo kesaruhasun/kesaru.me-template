@@ -7,6 +7,7 @@ import { NAV_LINKS } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { useToast } from '@/hooks/use-toast';
 
 const Logo = () => (
   <Link href="/" className="flex items-center gap-2 group">
@@ -19,7 +20,7 @@ const Logo = () => (
   </Link>
 );
 
-const NavLink = ({ href, label, projects, articles }: { href: string, label: string, projects?: boolean, articles?: boolean }) => {
+const NavLink = ({ href, label }: { href: string, label: string }) => {
   const pathname = usePathname();
   const isActive = pathname === href;
 
@@ -34,13 +35,20 @@ const NavLink = ({ href, label, projects, articles }: { href: string, label: str
       )}
     >
       {label}
-      {projects && <span className="text-muted-foreground/50 ml-1.5">(Projects)</span>}
-      {articles && <span className="text-muted-foreground/50 ml-1.5">(Articles)</span>}
     </Link>
   );
 };
 
 export function Header() {
+    const { toast } = useToast();
+
+    const handleSourceCodeClick = () => {
+        toast({
+            title: "Source Code",
+            description: "You're already looking at it! This portfolio is open-source and was built with the help of an AI assistant.",
+        });
+    };
+
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 flex h-16 items-center justify-between">
@@ -49,14 +57,14 @@ export function Header() {
         </div>
         
         <nav className="hidden md:flex items-center gap-4">
-            <NavLink href="/" label="Nexus (Home)" />
-            <NavLink href="/ventures" label="Ventures" projects />
-            <NavLink href="/chronicles" label="Chronicles" articles />
-            <NavLink href="/about" label="Profile (About)" />
+            <NavLink href="/" label="Home" />
+            <NavLink href="/ventures" label="Projects" />
+            <NavLink href="/chronicles" label="Blog" />
+            <NavLink href="/about" label="About" />
         </nav>
 
         <div className="flex items-center gap-4">
-            <Button variant="outline" size="icon">
+            <Button variant="outline" size="icon" onClick={handleSourceCodeClick}>
                 <CodeXml className="h-5 w-5" />
             </Button>
           <div className="md:hidden">
@@ -75,7 +83,7 @@ export function Header() {
                       <Link
                         key={link.href}
                         href={link.href}
-                        className="text-lg font-medium text-foreground hover:text-primary"
+                        className="text-lg font-medium text-foreground hover:text-primary capitalize"
                       >
                         {link.label}
                       </Link>
