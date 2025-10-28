@@ -3,7 +3,6 @@
 import Link from 'next/link';
 import { ARTICLES, PROJECTS } from '@/lib/data';
 import { TypingAnimation } from '@/components/typing-animation';
-import { useViewMode } from '@/context/ViewModeContext';
 import { ProjectCard } from '@/components/project-card';
 import { ArticleCard } from '@/components/article-card';
 import { Button } from '@/components/ui/button';
@@ -77,62 +76,6 @@ function CliView() {
     );
 }
 
-
-function GuiView() {
-  const latestArticles = ARTICLES.slice(0, 3);
-  const featuredProjects = PROJECTS.slice(0, 3);
-
-  return (
-    <div className="space-y-16 sm:space-y-24">
-      <section id="hero" className="text-center space-y-6">
-        <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-primary font-headline">
-          Kesaru
-        </h1>
-        <div className="text-xl sm:text-2xl md:text-3xl text-foreground/80 max-w-3xl mx-auto flex items-center justify-center gap-2 min-h-9">
-            <TypingAnimation />
-        </div>
-        <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          A software architect and creative technologist building the next generation of web experiences.
-        </p>
-        <div className="flex gap-4 justify-center">
-            <Button asChild size="lg">
-                <Link href="/ventures">View My Work</Link>
-            </Button>
-            <Button asChild size="lg" variant="outline">
-                <Link href="/beacon">Get In Touch</Link>
-            </Button>
-        </div>
-      </section>
-
-      <section id="featured-ventures" className="space-y-8">
-        <h2 className="text-3xl font-bold text-center tracking-tight font-headline">Featured Ventures</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {featuredProjects.map((project) => (
-            <ProjectCard key={project.id} project={project} />
-          ))}
-        </div>
-      </section>
-
-      <section id="latest-articles" className="space-y-8">
-        <h2 className="text-3xl font-bold text-center tracking-tight font-headline">Latest Chronicles</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {latestArticles.map((article) => (
-            <ArticleCard key={article.slug} article={article} />
-          ))}
-        </div>
-      </section>
-
-    </div>
-  );
-}
-
-
 export default function Home() {
-  const { viewMode } = useViewMode();
-
-  if (viewMode === 'cli') {
-    return <CliView />;
-  }
-
-  return <GuiView />;
+  return <CliView />;
 }
