@@ -7,6 +7,7 @@ import { NAV_LINKS } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { useViewMode } from '@/context/ViewModeContext';
 
 const Logo = () => (
   <Link href="/" className="flex items-center gap-2 group">
@@ -39,6 +40,8 @@ const NavLink = ({ href, label }: { href: string, label: string }) => {
 };
 
 export function Header() {
+  const { viewMode, toggleViewMode } = useViewMode();
+
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 flex h-16 items-center justify-between">
@@ -53,8 +56,12 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <Button variant="outline" className="bg-accent/80 hover:bg-accent text-accent-foreground border-accent font-bold">
-            [GUI View]
+          <Button 
+            variant="outline" 
+            className="bg-accent/80 hover:bg-accent text-accent-foreground border-accent font-bold"
+            onClick={toggleViewMode}
+          >
+            [{viewMode === 'cli' ? 'GUI View' : 'CLI View'}]
           </Button>
           <div className="md:hidden">
             <Sheet>
