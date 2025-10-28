@@ -13,18 +13,6 @@
       "imageHint": "AutoPost interface"
     },
     {
-      "id": "article-1",
-      "description": "Person writing in a journal",
-      "imageUrl": "https://images.unsplash.com/photo-1612907527100-f02bb2b26b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3cml0aW5nJTIwam91cm5hbHxlbnwwfHx8fDE3NjE2Mjk3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "writing journal"
-    },
-    {
-      "id": "article-2",
-      "description": "Close-up of a keyboard",
-      "imageUrl": "https://images.unsplash.com/photo-1698080054260-511e9cbcdc05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxrZXlib2FyZCUyMGNsb3NlfGVufDB8fHx8MTc2MTYxODIzNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "keyboard close"
-    },
-    {
       "id": "article-3",
       "description": "A book open on a desk",
       "imageUrl": "https://images.unsplash.com/photo-1598369626023-65bce3f9698e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib29rJTIwZGVza3xlbnwwfHx8fDE3NjE2NDEyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",

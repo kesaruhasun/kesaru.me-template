@@ -98,52 +98,6 @@ export const ARTICLES: Article[] = [
 <p>By automating the decision-making, the optimization, and the deployment across 20+ channels with a single click, <a href="https://autopost.tekkeys.com" target="_blank" rel="noopener noreferrer">AutoPost</a> serves as the perfect first God in our Pantheon—proving that we, the architects, can deliver powerful, intelligent, and scalable automation solutions to the world.</p>
     `
   },
-  {
-    slug: 'demystifying-quantum-entanglement',
-    title: 'Demystifying Quantum Entanglement',
-    excerpt: 'Exploring the shift from centralized platforms to a more open, user-controlled internet.',
-    date: '2024-10-26',
-    category: 'Technology',
-    tags: ['Web3', 'Blockchain', 'Decentralization'],
-    imagePlaceholderId: 'article-1',
-    content: `
-<h2>The Dawn of a New Internet Era</h2>
-
-<p>For decades, the internet has been dominated by a handful of tech giants. This centralization, while convenient, has raised concerns about data privacy, censorship, and innovation. The decentralized web, or Web3, promises a paradigm shift.</p>
-
-<h3>Core Principles of Web3</h3>
-
-<ul class="list-disc list-inside space-y-2">
-  <li><strong>Decentralization:</strong> Power and control are distributed among users, not concentrated in a single entity.</li>
-  <li><strong>Trustlessness:</strong> Interactions are facilitated by smart contracts and cryptographic proofs, reducing the need for intermediaries.</li>
-  <li><strong>Permissionlessness:</strong> Anyone can participate, build, and innovate without seeking approval from a central authority.</li>
-</ul>
-
-<p>This article delves into the core technologies powering this movement, from blockchain and smart contracts to decentralized storage and identity solutions.</p>
-    `,
-  },
-  {
-    slug: 'the-future-of-decentralized-ai',
-    title: 'The Future of Decentralized AI',
-    excerpt: 'A deep dive into techniques for building blazing-fast React applications.',
-    date: '2024-09-15',
-    category: 'Development',
-    tags: ['React', 'Performance', 'JavaScript'],
-    imagePlaceholderId: 'article-2',
-    content: `
-<h2>Why Performance Matters</h2>
-<p>In today's fast-paced digital world, user experience is paramount. A slow-loading or sluggish application can lead to high bounce rates and frustrated users. For React developers, understanding how to optimize performance is a critical skill.</p>
-
-<h3>Key Optimization Strategies</h3>
-<ol class="list-decimal list-inside space-y-2">
-  <li><strong>Memoization:</strong> Using \`React.memo\`, \`useMemo\`, and \`useCallback\` to prevent unnecessary re-renders.</li>
-  <li><strong>Code Splitting:</strong> Leveraging dynamic \`import()\` and React.lazy to load components only when they are needed.</li>
-  <li><strong>Virtualization:</strong> Efficiently rendering large lists and tabular data using libraries like React Window.</li>
-</ol>
-
-<p>We'll explore each of these techniques with practical code examples and performance benchmarks.</p>
-    `,
-  },
 ];
 
 export const SKILLS: SkillCategory[] = [
