@@ -57,15 +57,3 @@
     @apply bg-background text-foreground;
   }
 }
-
-@layer components {
-  .hero-background {
-    @apply relative bg-cover bg-center bg-no-repeat;
-    background-image: url('/images/kesaru.me_cover_pic.webp');
-  }
-
-  .hero-background::before {
-    content: '';
-    @apply absolute inset-0 bg-black/70 z-0;
-  }
-}

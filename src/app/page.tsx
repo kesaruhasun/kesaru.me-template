@@ -14,8 +14,8 @@ export default function Home() {
 
     return (
         <div className="space-y-24">
-            <section className="hero-background text-center py-20 rounded-lg overflow-hidden">
-                <div className="relative z-10">
+            <section className="text-center py-20 rounded-lg bg-card">
+                <div>
                     <h1 className="text-5xl md:text-7xl font-bold font-headline tracking-tight text-white">Kesaru</h1>
                     <p className="mt-4 text-lg md:text-xl text-primary/90">
                         <TypingAnimation text="Code, Create, Innovate" />
