@@ -54,6 +54,5 @@
   }
   body {
     @apply bg-background text-foreground;
-    background-image: radial-gradient(ellipse at top, hsl(var(--primary) / 0.1), transparent 60%);
   }
 }
