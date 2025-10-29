@@ -29,7 +29,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <body className={cn("font-body antialiased bg-background text-foreground min-h-screen flex flex-col", fontBody.variable, fontHeadline.variable)}>
+      <body className={cn("font-body antialiased bg-background text-foreground min-h-screen flex flex-col [background-image:radial-gradient(ellipse_100%_50%_at_50%_0%,rgba(132,204,22,0.1),transparent)]", fontBody.variable, fontHeadline.variable)}>
         <Header />
         <main className="flex-grow container mx-auto px-4 py-8 sm:px-6 lg:px-8">
           {children}
