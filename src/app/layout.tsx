@@ -20,6 +20,9 @@ const fontHeadline = Fira_Code({
 export const metadata: Metadata = {
   title: 'Kesaru Portfolio',
   description: 'The personal portfolio of Kesaru.',
+  icons: {
+    icon: '/favicon.svg',
+  }
 };
 
 export default function RootLayout({
