@@ -4,6 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { Calendar, Folder, Tag } from 'lucide-react';
 import Image from 'next/image';
 import { getPlaceholderImage } from '@/lib/placeholder-images';
+import type { Metadata } from 'next';
 
 type ArticlePageProps = {
   params: {
@@ -16,6 +17,48 @@ export function generateStaticParams() {
     slug: article.slug,
   }));
 }
+
+export function generateMetadata({ params }: ArticlePageProps): Metadata {
+  const article = ARTICLES.find((a) => a.slug === params.slug);
+
+  if (!article) {
+    return {
+      title: 'Article Not Found',
+    };
+  }
+
+  const placeholder = getPlaceholderImage(article.imagePlaceholderId);
+  // Assuming the site's base URL is deployed at a domain.
+  // For local dev, this might not resolve correctly, but it's correct for production.
+  const ogImageUrl = new URL(placeholder.imageUrl, process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:9002').toString();
+
+
+  return {
+    title: article.title,
+    description: article.excerpt,
+    openGraph: {
+      title: article.title,
+      description: article.excerpt,
+      type: 'article',
+      url: `/chronicles/${article.slug}`,
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: article.title,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: article.title,
+      description: article.excerpt,
+      images: [ogImageUrl],
+    },
+  };
+}
+
 
 export default function ArticlePage({ params }: ArticlePageProps) {
   const article = ARTICLES.find((a) => a.slug === params.slug);
