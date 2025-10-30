@@ -1,7 +1,7 @@
 import { ARTICLES } from '@/lib/data';
 import { notFound } from 'next/navigation';
 import { Badge } from '@/components/ui/badge';
-import { Calendar, Folder, Tag } from 'lucide-react';
+import { Calendar, Folder } from 'lucide-react';
 import Image from 'next/image';
 import { getPlaceholderImage } from '@/lib/placeholder-images';
 import type { Metadata } from 'next';
@@ -28,9 +28,8 @@ export function generateMetadata({ params }: ArticlePageProps): Metadata {
   }
 
   const placeholder = getPlaceholderImage(article.imagePlaceholderId);
-  // Assuming the site's base URL is deployed at a domain.
-  // For local dev, this might not resolve correctly, but it's correct for production.
-  const ogImageUrl = new URL(placeholder.imageUrl, process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:9002').toString();
+  const siteUrl = process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:9002';
+  const ogImageUrl = new URL(placeholder.imageUrl, siteUrl).toString();
 
 
   return {
@@ -94,12 +93,13 @@ export default function ArticlePage({ params }: ArticlePageProps) {
         </div>
       </header>
 
-      <div className="aspect-[16/9] relative w-full rounded-lg overflow-hidden mb-8">
+      <div className="relative w-full rounded-lg overflow-hidden mb-8">
           <Image 
             src={placeholder.imageUrl}
             alt={article.title}
-            fill
-            className="object-cover"
+            width={1200}
+            height={675}
+            className="w-full h-auto object-contain"
             data-ai-hint={placeholder.imageHint}
             priority
           />
