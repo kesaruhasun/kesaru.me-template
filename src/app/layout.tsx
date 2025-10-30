@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
-import { Inter, Fira_Code } from 'next/font/google';
+import { Inter, Source_Code_Pro } from 'next/font/google';
 import { cn } from '@/lib/utils';
 
 
@@ -12,7 +12,7 @@ const fontBody = Inter({
   variable: '--font-body',
 });
 
-const fontHeadline = Fira_Code({
+const fontHeadline = Source_Code_Pro({
   subsets: ['latin'],
   variable: '--font-headline',
 });
