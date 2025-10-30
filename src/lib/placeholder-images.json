@@ -29,6 +29,12 @@
       "description": "A portrait of Kesaru Hasun Dhanasinghe",
       "imageUrl": "/images/kesaru_portrait.png",
       "imageHint": "Kesaru portrait"
+    },
+    {
+      "id": "pigs-can-fly",
+      "description": "An illustration of a pig with wings flying against a blue sky.",
+      "imageUrl": "/images/Pigs_Can_Fly.webp",
+      "imageHint": "flying pig"
     }
   ]
 }
