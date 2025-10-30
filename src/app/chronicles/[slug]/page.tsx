@@ -67,7 +67,7 @@ export default function ArticlePage({ params }: ArticlePageProps) {
                    prose-headings:text-primary prose-headings:font-headline prose-headings:font-bold
                    prose-h2:text-3xl prose-h3:text-2xl prose-h4:text-xl
                    prose-a:text-accent prose-a:transition-colors hover:prose-a:text-accent/80
-                   prose-strong:text-primary-foreground
+                   prose-strong:text-primary
                    prose-blockquote:border-l-primary prose-blockquote:text-muted-foreground
                    prose-ul:list-disc prose-ul:ml-6
                    prose-code:bg-card prose-code:text-accent prose-code:p-1 prose-code:rounded-sm"
