@@ -29,7 +29,11 @@ export function generateMetadata({ params }: ArticlePageProps): Metadata {
 
   const placeholder = getPlaceholderImage(article.imagePlaceholderId);
   const siteUrl = process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:9002';
-  const ogImageUrl = new URL(placeholder.imageUrl, siteUrl).toString();
+  
+  // Ensure the URL is absolute for OG image
+  const ogImageUrl = placeholder.imageUrl.startsWith('http') 
+    ? placeholder.imageUrl 
+    : new URL(placeholder.imageUrl, siteUrl).toString();
 
 
   return {
