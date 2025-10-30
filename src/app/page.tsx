@@ -45,22 +45,6 @@ export default function Home() {
             </section>
 
             <section>
-                <h2 className="text-3xl font-bold font-headline mb-8">Latest Ventures</h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {latestVentures.map((project) => (
-                        <ProjectCard key={project.id} project={project} />
-                    ))}
-                </div>
-                 <div className="mt-8 text-center">
-                    <Button asChild variant="ghost">
-                        <Link href="/ventures">
-                            View All Projects <ArrowRight className="ml-2 h-4 w-4" />
-                        </Link>
-                    </Button>
-                </div>
-            </section>
-
-            <section>
                 <h2 className="text-3xl font-bold font-headline mb-8">Recent Chronicles</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                     {recentChronicles.map((article) => (
@@ -71,6 +55,22 @@ export default function Home() {
                     <Button asChild variant="ghost">
                         <Link href="/chronicles">
                             Read All Blog <ArrowRight className="ml-2 h-4 w-4" />
+                        </Link>
+                    </Button>
+                </div>
+            </section>
+
+            <section>
+                <h2 className="text-3xl font-bold font-headline mb-8">Latest Ventures</h2>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    {latestVentures.map((project) => (
+                        <ProjectCard key={project.id} project={project} />
+                    ))}
+                </div>
+                 <div className="mt-8 text-center">
+                    <Button asChild variant="ghost">
+                        <Link href="/ventures">
+                            View All Projects <ArrowRight className="ml-2 h-4 w-4" />
                         </Link>
                     </Button>
                 </div>
