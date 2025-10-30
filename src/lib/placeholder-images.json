@@ -9,7 +9,7 @@
     {
       "id": "autopost-cover",
       "description": "Preview of the AutoPost application interface.",
-      "imageUrl": "https://autopost.tekkeys.com/autopost_preview.png",
+      "imageUrl": "/images/autopost_preview.webp",
       "imageHint": "AutoPost interface"
     },
     {
