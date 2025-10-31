@@ -35,6 +35,12 @@
       "description": "An illustration of a pig with wings flying against a blue sky.",
       "imageUrl": "/images/Pigs_Can_Fly.webp",
       "imageHint": "flying pig"
+    },
+    {
+      "id": "automation-paradox-cover",
+      "description": "A brain with gears representing the paradox of automation and fear.",
+      "imageUrl": "/images/the_automation_paradox_main_image.webp",
+      "imageHint": "automation paradox"
     }
   ]
 }
