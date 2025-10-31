@@ -1,3 +1,4 @@
+
 import type { NavLink, Project, Article, SkillCategory, TimelineItem, SocialLink } from '@/types';
 import { Github, Twitter, Linkedin, Instagram, Facebook, Code } from 'lucide-react';
 
@@ -58,7 +59,7 @@ export const ARTICLES: Article[] = [
       <p>This confirmed my belief: <strong>In two years, the businesses that do not get accustomed to AI automation will be destroyed.</strong> The arrival of robust AI won't gently displace jobs—it will obliterate the efficiency gap between those who automate and those who don't.</p>
       
       <h3>Building the Pantheon of Automation</h3>
-      <p>I decided to stop fighting that paradox and enter the market to solve it. My knowledge of software development, combined with my childhood vision, drives my company, **<a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a>**, and our first product, **<a href="https://autopost.tekkeys.com" target="_blank" rel="noopener noreferrer">AutoPost</a>** (the social media AI generation tool).</p>
+      <p>I decided to stop fighting that paradox and enter the market to solve it. My knowledge of software development, combined with my childhood vision, drives my company, <a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a>, and our first product, <a href="https://autopost.tekkeys.com" target="_blank" rel="noopener noreferrer">AutoPost</a> (the social media AI generation tool).</p>
       <p>My supreme goal remains unchanged: to create companies that are fully automated, where entrepreneurs become <strong>SOLOpreneurs</strong> supported by a suite of intelligent AI agents—the <strong>gods that are creating the gods</strong>.</p>
       <p>This journey—from a curious kid consumed by Python to a founder building AI Agentic Systems—is built on a simple commitment: <strong>to keep learning, keep building, and keep pushing past the fear of automation.</strong> I know I will succeed, and I am willing to put in the effort, adapt, and learn from every failure to achieve my goal of a 5-figure income by next year.</p>
       <p>Automation isn't the future—it's already here. And I'm not just preparing for it; <strong>I'm actively creating it.</strong></p>
