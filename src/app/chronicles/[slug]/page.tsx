@@ -5,6 +5,7 @@ import { Calendar, Folder } from 'lucide-react';
 import Image from 'next/image';
 import { getPlaceholderImage } from '@/lib/placeholder-images';
 import type { Metadata } from 'next';
+import { ShareButton } from '@/components/share-button';
 
 type ArticlePageProps = {
   params: {
@@ -90,10 +91,13 @@ export default function ArticlePage({ params }: ArticlePageProps) {
                 {article.title}
             </h1>
         </div>
-        <div className="flex flex-wrap gap-2">
-            {article.tags.map((tag) => (
-                <Badge key={tag} variant="secondary">{tag}</Badge>
-            ))}
+        <div className="flex items-center justify-between">
+            <div className="flex flex-wrap gap-2">
+                {article.tags.map((tag) => (
+                    <Badge key={tag} variant="secondary">{tag}</Badge>
+                ))}
+            </div>
+            <ShareButton title={article.title} />
         </div>
       </header>
 
