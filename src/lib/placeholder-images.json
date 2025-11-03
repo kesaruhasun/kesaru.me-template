@@ -41,6 +41,12 @@
       "description": "A brain with gears representing the paradox of automation and fear.",
       "imageUrl": "/images/the_automation_paradox_main_image.webp",
       "imageHint": "automation paradox"
+    },
+    {
+      "id": "how-i-ended-up-here-cover",
+      "description": "A winding path leading towards a sunrise, symbolizing a journey.",
+      "imageUrl": "/images/how_i_endedup_here.webp",
+      "imageHint": "journey path"
     }
   ]
 }
