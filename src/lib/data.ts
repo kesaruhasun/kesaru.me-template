@@ -54,13 +54,13 @@ export const EXPERIENCE: TimelineItem[] = [
     description: 'The role of Kesaru Hasun is to drive the executive and strategic vision for <a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a>, securing its foundational credibility and partnerships while directing the development and monetization of the specialized <a href="https://autopost.tekkeys.com" target="_blank" rel="noopener noreferrer">AutoPost AI Agentic System</a>.',
   },
   {
-    date: 'May 2024 - Present',
+    date: 'May 2024 - Aug 2025',
     title: 'Freelance Software Developer',
     subtitle: 'Remote',
     description: 'Focusing on UI modifications and building applications like barcode readers. I also work on personal projects, such as a fully automated system for social media content creation and posting, where AI handles everything from research to posting with my final consent.',
   },
    {
-    date: 'Apr 2024 - May 2024',
+    date: 'Apr 2024 - May 2025',
     title: 'IT Support Executive',
     subtitle: 'NameBirth (Pvt) Ltd (<a href="https://register.lk" target="_blank" rel="noopener noreferrer">register.lk</a>)',
     description: 'Provided on-site IT support, managed technical issues, and contributed to maintaining the company\'s infrastructure at <a href="https://register.lk" target="_blank" rel="noopener noreferrer">register.lk</a>.',
