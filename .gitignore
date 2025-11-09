@@ -1,45 +1,33 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
+writeFile --path=.gitignore --content=
+# Dependencies
 /node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+/bower_components
 
-# testing
-/coverage
-
-# next.js
-/.next/
-/out/
-
-# production
+# Build files
 /build
+/dist
+/.next
+/out
 
-# misc
-.DS_Store
-*.pem
-
-# debug
+# Log files
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
 
-# vercel
-.vercel
+# Environment variables
+.env
+.env.local
+.env.production.local
+.env.development.local
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
-
-.genkit/*
-.env*
-
-# firebase
+# Firebase
+.firebase
 firebase-debug.log
+database-debug.log
 firestore-debug.log
+
+# Other
+.DS_Store
+*.pem
+*.cache
