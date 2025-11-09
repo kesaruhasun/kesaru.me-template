@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Article } from '@/types';
@@ -17,12 +18,13 @@ export function ArticleCard({ article }: ArticleCardProps) {
     <Link href={`/chronicles/${article.slug}`} className="group block">
       <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 bg-card border border-border hover:border-primary/60 hover:shadow-lg hover:shadow-primary/10">
         <CardHeader className="p-0">
-          <div className="aspect-[4/3] relative overflow-hidden">
+          <div className="relative w-full">
             <Image
               src={placeholder.imageUrl}
               alt={article.title}
-              fill
-              className="object-cover transition-transform duration-300 group-hover:scale-105"
+              width={1200}
+              height={675}
+              className="object-contain w-full h-auto transition-transform duration-300 group-hover:scale-105"
               data-ai-hint={placeholder.imageHint}
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
