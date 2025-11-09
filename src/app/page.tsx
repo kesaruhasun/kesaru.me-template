@@ -1,4 +1,3 @@
-'use client';
 
 import Link from 'next/link';
 import { PROJECTS, SOCIAL_LINKS } from '@/lib/data';
