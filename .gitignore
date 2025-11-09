@@ -1,31 +1,50 @@
-writeFile --path=.gitignore --content=
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
 # Dependencies
 /node_modules
 /bower_components
+/.pnp
+.pnp.js
+.yarn/install-state.gz
 
 # Build files
 /build
 /dist
-/.next
-/out
+/.next/
+/out/
+
+# Vercel
+.vercel
+
+# Testing
+/coverage
 
 # Log files
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+firebase-debug.log
+database-debug.log
+firestore-debug.log
 
 # Environment variables
 .env
 .env.local
 .env.production.local
 .env.development.local
+.env*.local
 
 # Firebase
 .firebase
-firebase-debug.log
-database-debug.log
-firestore-debug.log
+
+# Genkit
+.genkit-state.json
+.genkit-traces.json
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
 
 # Other
 .DS_Store
