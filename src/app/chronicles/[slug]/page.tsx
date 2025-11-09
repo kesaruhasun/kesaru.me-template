@@ -1,4 +1,3 @@
-import { ARTICLES } from '@/lib/data';
 import { notFound } from 'next/navigation';
 import { Badge } from '@/components/ui/badge';
 import { Calendar, Folder } from 'lucide-react';
@@ -6,6 +5,7 @@ import Image from 'next/image';
 import { getPlaceholderImage } from '@/lib/placeholder-images';
 import type { Metadata } from 'next';
 import { ShareButton } from '@/components/share-button';
+import { getArticleData, getAllArticleSlugs } from '@/lib/articles';
 
 type ArticlePageProps = {
   params: {
@@ -14,13 +14,12 @@ type ArticlePageProps = {
 };
 
 export function generateStaticParams() {
-  return ARTICLES.map((article) => ({
-    slug: article.slug,
-  }));
+  const paths = getAllArticleSlugs();
+  return paths.map(p => ({ slug: p.params.slug }));
 }
 
-export function generateMetadata({ params }: ArticlePageProps): Metadata {
-  const article = ARTICLES.find((a) => a.slug === params.slug);
+export async function generateMetadata({ params }: ArticlePageProps): Promise<Metadata> {
+  const article = await getArticleData(params.slug);
 
   if (!article) {
     return {
@@ -31,7 +30,6 @@ export function generateMetadata({ params }: ArticlePageProps): Metadata {
   const placeholder = getPlaceholderImage(article.imagePlaceholderId);
   const siteUrl = process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:9002';
   
-  // Ensure the URL is absolute for OG image
   const ogImageUrl = placeholder.imageUrl.startsWith('http') 
     ? placeholder.imageUrl 
     : new URL(placeholder.imageUrl, siteUrl).toString();
@@ -64,8 +62,8 @@ export function generateMetadata({ params }: ArticlePageProps): Metadata {
 }
 
 
-export default function ArticlePage({ params }: ArticlePageProps) {
-  const article = ARTICLES.find((a) => a.slug === params.slug);
+export default async function ArticlePage({ params }: ArticlePageProps) {
+  const article = await getArticleData(params.slug);
 
   if (!article) {
     notFound();

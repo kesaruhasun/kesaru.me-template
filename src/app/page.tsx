@@ -1,16 +1,18 @@
 'use client';
 
 import Link from 'next/link';
-import { ARTICLES, PROJECTS, SOCIAL_LINKS } from '@/lib/data';
+import { PROJECTS, SOCIAL_LINKS } from '@/lib/data';
 import { ProjectCard } from '@/components/project-card';
 import { ArticleCard } from '@/components/article-card';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Mail } from 'lucide-react';
 import { TypingAnimation } from '@/components/typing-animation';
+import { getAllArticlesSorted } from '@/lib/articles';
+import type { Article } from '@/types';
 
 export default function Home() {
     const latestVentures = PROJECTS.slice(0, 3);
-    const recentChronicles = ARTICLES.slice(0, 2);
+    const recentChronicles = getAllArticlesSorted().slice(0, 2) as Article[];
 
     return (
         <div className="space-y-16">

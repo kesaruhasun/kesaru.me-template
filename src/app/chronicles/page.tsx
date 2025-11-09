@@ -1,7 +1,9 @@
 import { ArticleCard } from '@/components/article-card';
-import { ARTICLES } from '@/lib/data';
+import { getAllArticlesSorted } from '@/lib/articles';
+import type { Article } from '@/types';
 
 export default function ChroniclesPage() {
+  const articles = getAllArticlesSorted() as Article[];
   return (
     <div className="space-y-12">
       <header className="text-center space-y-4">
@@ -15,7 +17,7 @@ export default function ChroniclesPage() {
       
       <section>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {ARTICLES.map((article) => (
+          {articles.map((article) => (
             <ArticleCard key={article.slug} article={article} />
           ))}
         </div>
