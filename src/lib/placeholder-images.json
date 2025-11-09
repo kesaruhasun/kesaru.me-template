@@ -13,24 +13,6 @@
       "imageHint": "AutoPost interface"
     },
     {
-      "id": "article-3",
-      "description": "A book open on a desk",
-      "imageUrl": "https://images.unsplash.com/photo-1598369626023-65bce3f9698e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib29rJTIwZGVza3xlbnwwfHx8fDE3NjE2NDEyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "book desk"
-    },
-    {
-      "id": "article-4",
-      "description": "Lightbulb with ideas floating around",
-      "imageUrl": "https://images.unsplash.com/photo-1481761358943-130ed63403a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aWRlYSUyMGxpZ2h0YnVsYnxlbnwwfHx8fDE3NjE2NDEyMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "idea lightbulb"
-    },
-    {
-      "id": "about-hero",
-      "description": "A portrait of Kesaru Hasun Dhanasinghe",
-      "imageUrl": "/images/kesaru_portrait.png",
-      "imageHint": "Kesaru portrait"
-    },
-    {
       "id": "pigs-can-fly",
       "description": "An illustration of a pig with wings flying against a blue sky.",
       "imageUrl": "/images/Pigs_Can_Fly.webp",
@@ -47,6 +29,18 @@
       "description": "A winding path leading towards a sunrise, symbolizing a journey.",
       "imageUrl": "/images/how_i_endedup_here.webp",
       "imageHint": "journey path"
+    },
+    {
+      "id": "fking_singlish_main_image",
+      "description": "A collage representing Sri Lankan culture and Singlish.",
+      "imageUrl": "/images/fking_singlish_main_image.webp",
+      "imageHint": "Singlish SriLanka"
+    },
+    {
+      "id": "about-hero",
+      "description": "A portrait of Kesaru Hasun Dhanasinghe",
+      "imageUrl": "/images/kesaru_portrait.png",
+      "imageHint": "Kesaru portrait"
     }
   ]
 }
