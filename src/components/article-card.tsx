@@ -18,7 +18,7 @@ export function ArticleCard({ article }: ArticleCardProps) {
     <Link href={`/chronicles/${article.slug}`} className="group block">
       <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 bg-card border border-border hover:border-primary/60 hover:shadow-lg hover:shadow-primary/10">
         <CardHeader className="p-0">
-          <div className="relative w-full">
+          <div className="relative w-full overflow-hidden">
             <Image
               src={placeholder.imageUrl}
               alt={article.title}
@@ -27,7 +27,7 @@ export function ArticleCard({ article }: ArticleCardProps) {
               className="object-contain w-full h-auto transition-transform duration-300 group-hover:scale-105"
               data-ai-hint={placeholder.imageHint}
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent transition-all duration-300 group-hover:scale-105 group-hover:opacity-0"></div>
           </div>
         </CardHeader>
         <CardContent className="flex-grow p-6 space-y-3">

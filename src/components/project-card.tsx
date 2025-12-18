@@ -24,7 +24,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
             className="object-cover transition-transform duration-300 group-hover:scale-105"
             data-ai-hint={placeholder.imageHint}
           />
-           <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+           <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent transition-transform duration-300 group-hover:scale-105"></div>
         </div>
       </CardHeader>
       <CardContent className="flex-grow p-6 space-y-3">

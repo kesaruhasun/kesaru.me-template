@@ -55,4 +55,8 @@
   body {
     @apply bg-background text-foreground;
   }
+  .prose-si {
+    font-family: -apple-system, "Kohinoor Telugu", "Kohinoor Devanagari", "Noto Sans Sinhala", sans-serif;
+    line-height: 1.8;
+  }
 }

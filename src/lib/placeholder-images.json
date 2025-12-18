@@ -37,6 +37,18 @@
       "imageHint": "Singlish SriLanka"
     },
     {
+      "id": "find_your_tribe",
+      "description": "This design brings the bat-signal metaphor to life. It's about the act of showmanship—projecting your work into the world not for applause, but as a beacon to find your fellow Galileos and builders.",
+      "imageUrl": "/images/find_your_tribe.webp",
+      "imageHint": "Find your tribe"
+    },
+    {
+      "id": "why-scientists-hate-tech-giants",
+      "description": "Elon Musk’s portrait is the undeniable focal point. I’ve made his expression contemplative but intense—capturing that specific visionary vs. villain dichotomy that often fuels these debates. He is looking out, almost challenging the viewer.",
+      "imageUrl": "/images/why-scientists-hate-tech-giants.webp",
+      "imageHint": "Scientists vs Tech CEOs"
+    },
+    {
       "id": "about-hero",
       "description": "A portrait of Kesaru Hasun Dhanasinghe",
       "imageUrl": "/images/kesaru_portrait.png",
