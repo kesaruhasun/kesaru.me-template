@@ -17,7 +17,7 @@ type ArticlePageProps = {
 
 export function generateStaticParams() {
   const paths = getAllArticleSlugs();
-  return paths.map(p => ({ slug: p.params.slug }));
+  return paths;
 }
 
 export async function generateMetadata({ params }: ArticlePageProps): Promise<Metadata> {
