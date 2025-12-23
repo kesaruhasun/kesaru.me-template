@@ -1,11 +1,19 @@
 ---
-slug: 'the-automation-paradox'
-title: 'The Automation Paradox'
-excerpt: 'Why fear, not complexity, is the biggest threat to business. A look into the core of automation and the resistance holding companies back.'
+slug: the-automation-paradox
+title: The Automation Paradox
+excerpt: >-
+  Why fear, not complexity, is the biggest threat to business. A look into the
+  core of automation and the resistance holding companies back.
 date: '2024-11-10'
-category: 'Technology'
-tags: ['Automation', 'AI', 'Business Strategy', 'Python', 'Fear']
-imagePlaceholderId: 'automation-paradox-cover'
+category: Technology
+tags:
+  - Automation
+  - AI
+  - Business Strategy
+  - Python
+  - Fear
+imagePlaceholderId: automation-paradox-cover
+status: Published
 ---
 
 ## The Automation Paradox: Why Fear, Not Complexity, is the Biggest Threat to Business

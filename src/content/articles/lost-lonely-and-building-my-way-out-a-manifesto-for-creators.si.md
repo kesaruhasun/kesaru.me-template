@@ -1,11 +1,22 @@
 ---
-slug: 'lost-lonely-and-building-my-way-out-a-manifesto-for-creators'
-title: 'තනිවීම, අතරමං වීම සහ මම මාවම හොයා ගැනීම (Lost, Lonely, and Building My Way Out)'
-excerpt: 'ජීවිතේ අතරමං වුනහම දැනෙන හැඟීම, ''Builders la'' හොයාගෙන යන ගමන සහ process එකට ආදරේ කරන එක ගැන මගේ Manifesto එක.'
+slug: lost-lonely-and-building-my-way-out-a-manifesto-for-creators
+title: >-
+  තනිවීම, අතරමං වීම සහ මම මාවම හොයා ගැනීම (Lost, Lonely, and Building My Way
+  Out)
+excerpt: >-
+  ජීවිතේ අතරමං වුනහම දැනෙන හැඟීම, 'Builders la' හොයාගෙන යන ගමන සහ process එකට
+  ආදරේ කරන එක ගැන මගේ Manifesto එක.
 date: '2025-12-07'
-category: 'Reflections'
-tags: ['Builder Mindset', 'Personal Growth', 'Creativity', 'Startup Life', 'Mental Health', 'Motivation']
-imagePlaceholderId: 'find_your_tribe'
+category: Reflections
+tags:
+  - Builder Mindset
+  - Personal Growth
+  - Creativity
+  - Startup Life
+  - Mental Health
+  - Motivation
+imagePlaceholderId: find_your_tribe
+status: Published
 ---
 
 මට මේ දවස්වල මාර අවුල්. නිකන් අතරමං වෙලා වගේ. 😔

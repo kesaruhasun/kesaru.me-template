@@ -1,11 +1,22 @@
 ---
-slug: 'fking-singlish-sri-lankan-english-vocabulary'
+slug: fking-singlish-sri-lankan-english-vocabulary
 title: 'Fking Singlish : සුද්දට හිතාගන්න බැරි අපේ ''English'''
-excerpt: '"Singlish" කියන්නේ විහිළුවක් නෙවෙයි; ඒක අපේ Identity එක. බ්‍රිතාන්‍යයන්ටයි ඇමෙරිකන්කාරයන්ටයි පිස්සු හැදෙන, අපේම වචන, ව්‍යාකරණ සහ Cultural Nuances ගැන සම්පූර්ණ විග්‍රහයක්.'
+excerpt: >-
+  "Singlish" කියන්නේ විහිළුවක් නෙවෙයි; ඒක අපේ Identity එක. බ්‍රිතාන්‍යයන්ටයි
+  ඇමෙරිකන්කාරයන්ටයි පිස්සු හැදෙන, අපේම වචන, ව්‍යාකරණ සහ Cultural Nuances ගැන
+  සම්පූර්ණ විග්‍රහයක්.
 date: '2025-11-09'
-category: 'Culture'
-tags: ['Sri Lanka', 'Language', 'Singlish', 'Vocabulary', 'Culture', 'Travel', 'English']
-imagePlaceholderId: 'fking_singlish_main_image'
+category: Culture
+tags:
+  - Sri Lanka
+  - Language
+  - Singlish
+  - Vocabulary
+  - Culture
+  - Travel
+  - English
+imagePlaceholderId: fking_singlish_main_image
+status: Published
 ---
 
 මේ Article එක ලියවෙන්නේ 'Singlish' ගැන. මොකක්ද මේ Singlish කියන්නේ? ඔයාලා අහලා ඇති American English (US English), Canadian English, British English (UK English), Australian English, සහ Indian English ගැන පවා. ඒත් Sri Lankan English ගැන ලියවුනු ලිපි හොයාගන්න හරිම අමාරුයි.

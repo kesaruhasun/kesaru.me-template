@@ -1,11 +1,19 @@
 ---
-slug: 'the-tekkeys-story'
+slug: the-tekkeys-story
 title: 'The Tekkeys Story: The Gods Creating the Gods'
-excerpt: 'The origin story of Tekkeys, our dual mission, and our flagship AI Agentic System, AutoPost. Discover how we are building the pantheon of automation.'
+excerpt: >-
+  The origin story of Tekkeys, our dual mission, and our flagship AI Agentic
+  System, AutoPost. Discover how we are building the pantheon of automation.
 date: '2024-11-01'
-category: 'Ventures'
-tags: ['Tekkeys', 'AI', 'Automation', 'Startups', 'AutoPost']
-imagePlaceholderId: 'tekkeys-cover'
+category: Ventures
+tags:
+  - Tekkeys
+  - AI
+  - Automation
+  - Startups
+  - AutoPost
+imagePlaceholderId: tekkeys-cover
+status: Published
 ---
 
 ## The Origin and Core Mission

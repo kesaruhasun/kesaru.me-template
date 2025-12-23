@@ -1,11 +1,21 @@
 ---
-slug: 'lost-lonely-and-building-my-way-out-a-manifesto-for-creators'
+slug: lost-lonely-and-building-my-way-out-a-manifesto-for-creators
 title: 'Lost, Lonely, and Building My Way Out: A Manifesto for Creators'
-excerpt: 'A personal reflection on feeling lost, seeking the company of passionate builders ("Galileos"), and rediscovering the joy of creating for the sake of the process itself.'
+excerpt: >-
+  A personal reflection on feeling lost, seeking the company of passionate
+  builders ("Galileos"), and rediscovering the joy of creating for the sake of
+  the process itself.
 date: '2025-12-07'
-category: 'Reflections'
-tags: ['Builder Mindset', 'Personal Growth', 'Creativity', 'Startup Life', 'Mental Health', 'Motivation']
-imagePlaceholderId: 'find_your_tribe'
+category: Reflections
+tags:
+  - Builder Mindset
+  - Personal Growth
+  - Creativity
+  - Startup Life
+  - Mental Health
+  - Motivation
+imagePlaceholderId: find_your_tribe
+status: Published
 ---
 
 I have been feeling a bit lost lately.

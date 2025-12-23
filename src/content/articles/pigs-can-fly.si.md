@@ -1,11 +1,19 @@
 ---
-slug: 'pigs-can-fly'
-title: 'ඌරන්ට පියාඹන්න පුළුවන් (Pigs Can Fly)'
-excerpt: 'අපේ අනන්‍යතාවය, සමාජයේ රාමු, සහ මිනිස් ආත්මයේ සීමා මායිම් බිඳ දැමීම ගැන මගේ පුද්ගලික කතාවක්.'
+slug: pigs-can-fly
+title: ඌරන්ට පියාඹන්න පුළුවන් (Pigs Can Fly)
+excerpt: >-
+  අපේ අනන්‍යතාවය, සමාජයේ රාමු, සහ මිනිස් ආත්මයේ සීමා මායිම් බිඳ දැමීම ගැන මගේ
+  පුද්ගලික කතාවක්.
 date: '2024-11-05'
-category: 'Reflections'
-tags: ['Personal', 'Philosophy', 'Identity', 'Creativity', 'Funny Boy']
-imagePlaceholderId: 'pigs-can-fly'
+category: Reflections
+tags:
+  - Personal
+  - Philosophy
+  - Identity
+  - Creativity
+  - Funny Boy
+imagePlaceholderId: pigs-can-fly
+status: Published
 ---
 
 මම මේ Website එක පටන් ගත්තේ ඊයේ. ඒත් මට අමුතු හෙණයක් වැදිලා වගේ (Peculiar urge) දවස ගානේ මුකුත් ලියන්න හිතුනා. අද මම ලියන්නේ මගේ කතාව. මේක මගේ Company එක ගැන නෙවෙයි; මම මාර විදියට විශ්වාස කරන "පිස්සු" දර්ශනයක් ගැන.

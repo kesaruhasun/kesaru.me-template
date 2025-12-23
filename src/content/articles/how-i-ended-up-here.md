@@ -1,11 +1,20 @@
 ---
-slug: 'how-i-ended-up-here'
-title: 'How I Ended Up Here'
-excerpt: 'The story of how I balanced student life, discovered Ikigai, and built an AI startup. A personal journey of passion, automation, and finding my path at SLIIT.'
+slug: how-i-ended-up-here
+title: How I Ended Up Here
+excerpt: >-
+  The story of how I balanced student life, discovered Ikigai, and built an AI
+  startup. A personal journey of passion, automation, and finding my path at
+  SLIIT.
 date: '2024-11-15'
-category: 'Reflections'
-tags: ['Personal Journey', 'Student Entrepreneur', 'AI', 'Automation', 'Startup']
-imagePlaceholderId: 'how-i-ended-up-here-cover'
+category: Reflections
+tags:
+  - Personal Journey
+  - Student Entrepreneur
+  - AI
+  - Automation
+  - Startup
+imagePlaceholderId: how-i-ended-up-here-cover
+status: Published
 ---
 
 ## How I Ended Up Here

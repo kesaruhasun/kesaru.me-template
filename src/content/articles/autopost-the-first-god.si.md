@@ -1,11 +1,18 @@
 ---
-slug: 'autopost-the-first-god'
+slug: autopost-the-first-god
 title: 'AutoPost: දේව මණ්ඩලයේ පළමු දෙවියා'
-excerpt: 'Content හදන එක වදයක් වුනාට, අපේ පළමු AI Agentic System එක වන AutoPost එක ඒ මුළු Workflow එකම "මැජික්" එකක් කරන හැටි.'
+excerpt: >-
+  Content හදන එක වදයක් වුනාට, අපේ පළමු AI Agentic System එක වන AutoPost එක ඒ
+  මුළු Workflow එකම "මැජික්" එකක් කරන හැටි.
 date: '2024-10-28'
-category: 'Ventures'
-tags: ['AutoPost', 'AI Agent', 'Automation', 'Content Creation']
-imagePlaceholderId: 'autopost-cover'
+category: Ventures
+tags:
+  - AutoPost
+  - AI Agent
+  - Automation
+  - Content Creation
+imagePlaceholderId: autopost-cover
+status: Published
 ---
 
 ## නිර්මාණයේ අවශ්‍යතාවය (The Necessity of Creation) ⚒️

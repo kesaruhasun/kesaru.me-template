@@ -17,8 +17,11 @@ export function getAllArticlesSorted() {
       const fileContents = fs.readFileSync(fullPath, 'utf8');
       const matterResult = matter(fileContents);
 
+      const status = matterResult.data.status || 'Published'; // Default to Published for backward compatibility (manual files)
+
       return {
         slug,
+        status,
         ...(matterResult.data as {
           title: string;
           date: string;
@@ -28,7 +31,8 @@ export function getAllArticlesSorted() {
           imagePlaceholderId: string;
         }),
       };
-    });
+    })
+    .filter((article) => article.status === 'Published'); // Only show Published articles
 
   return allArticlesData.sort((a, b) => {
     if (a.date < b.date) {
@@ -44,6 +48,13 @@ export function getAllArticleSlugs() {
   const paths: { slug: string[] }[] = [];
 
   fileNames.forEach((fileName) => {
+    const fullPath = path.join(articlesDirectory, fileName);
+    const fileContents = fs.readFileSync(fullPath, 'utf8');
+    const matterResult = matter(fileContents);
+    const status = matterResult.data.status || 'Published';
+
+    if (status !== 'Published') return; // Skip non-published for SSG
+
     if (fileName.endsWith('.si.md')) {
       // For Sinhala files, create path like /slug/sin
       const slug = fileName.replace(/\.si\.md$/, '');

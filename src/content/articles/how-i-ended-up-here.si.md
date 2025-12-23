@@ -1,11 +1,19 @@
 ---
-slug: 'how-i-ended-up-here'
-title: 'මම එතැනින් මෙතැනට ආ හැටි (How I Ended Up Here)'
-excerpt: 'ශිෂ්‍ය ජිවිතේ, Startup පිස්සුව සහ ''Ikigai'' හොයාගත්ත මගේ කතාව. මම කොහොමද SLIIT එකයි, මගේ Company එකයි දෙකම Balance කරන්නේ?'
+slug: how-i-ended-up-here
+title: මම එතැනින් මෙතැනට ආ හැටි (How I Ended Up Here)
+excerpt: >-
+  ශිෂ්‍ය ජිවිතේ, Startup පිස්සුව සහ 'Ikigai' හොයාගත්ත මගේ කතාව. මම කොහොමද SLIIT
+  එකයි, මගේ Company එකයි දෙකම Balance කරන්නේ?
 date: '2024-11-15'
-category: 'Reflections'
-tags: ['Personal Journey', 'Student Entrepreneur', 'AI', 'Automation', 'Startup']
-imagePlaceholderId: 'how-i-ended-up-here-cover'
+category: Reflections
+tags:
+  - Personal Journey
+  - Student Entrepreneur
+  - AI
+  - Automation
+  - Startup
+imagePlaceholderId: how-i-ended-up-here-cover
+status: Published
 ---
 
 ## මම කොහොමද මෙතැනට වැටුනේ? 🤔

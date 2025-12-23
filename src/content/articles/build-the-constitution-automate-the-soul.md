@@ -1,11 +1,19 @@
 ---
-slug: 'build-the-constitution-automate-the-soul'
+slug: build-the-constitution-automate-the-soul
 title: 'Build the Constiution, Then Automate the Soul'
-excerpt: 'Stop chasing peak dopamine and start building a personal framework. Learn how to use feedback loops and a "Personal Constitution" to master your time and goals.'
+excerpt: >-
+  Stop chasing peak dopamine and start building a personal framework. Learn how
+  to use feedback loops and a "Personal Constitution" to master your time and
+  goals.
 date: '2025-12-23'
-category: 'Thoughts'
-tags: ['Productivity', 'Systems', 'Growth', 'Feedback-Loops']
-imagePlaceholderId: 'build-the-constitution-automate-the-soul-cover.webp'
+category: Thoughts
+tags:
+  - Productivity
+  - Systems
+  - Growth
+  - Feedback-Loops
+imagePlaceholderId: build-the-constitution-automate-the-soul-cover.webp
+status: Published
 ---
 
 

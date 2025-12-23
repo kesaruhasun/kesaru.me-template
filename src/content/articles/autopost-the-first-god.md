@@ -1,11 +1,18 @@
 ---
-slug: 'autopost-the-first-god'
+slug: autopost-the-first-god
 title: 'AutoPost: The First God in the Pantheon'
-excerpt: 'A look at AutoPost, the AI Agentic System built to solve the content crisis by automating the entire workflow from idea to deployment.'
+excerpt: >-
+  A look at AutoPost, the AI Agentic System built to solve the content crisis by
+  automating the entire workflow from idea to deployment.
 date: '2024-10-28'
-category: 'Ventures'
-tags: ['AutoPost', 'AI Agent', 'Automation', 'Content Creation']
-imagePlaceholderId: 'autopost-cover'
+category: Ventures
+tags:
+  - AutoPost
+  - AI Agent
+  - Automation
+  - Content Creation
+imagePlaceholderId: autopost-cover
+status: Published
 ---
 
 ## The Necessity of Creation

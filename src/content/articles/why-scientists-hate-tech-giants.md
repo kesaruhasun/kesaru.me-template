@@ -1,11 +1,20 @@
 ---
-slug: 'why-scientists-hate-tech-giants'
+slug: why-scientists-hate-tech-giants
 title: 'Why Scientists Hate Tech Giants: A Student’s Perspective'
-excerpt: 'We often mistake the skepticism of scientists for hatred of progress. But as I discovered, they do not hate the builders; they simply want us to check the math before we jump off the cliff.'
+excerpt: >-
+  We often mistake the skepticism of scientists for hatred of progress. But as I
+  discovered, they do not hate the builders; they simply want us to check the
+  math before we jump off the cliff.
 date: '2025-12-09'
-category: 'Reflections'
-tags: ['Tech Culture', 'Science', 'Entrepreneurship', 'Demis Hassabis', 'Future']
-imagePlaceholderId: 'why-scientists-hate-tech-giants'
+category: Reflections
+tags:
+  - Tech Culture
+  - Science
+  - Entrepreneurship
+  - Demis Hassabis
+  - Future
+imagePlaceholderId: why-scientists-hate-tech-giants
+status: Published
 ---
 
 > We often think we must choose between the exciting magic of the storyteller and the cold hard facts of the scientist, but true progress - the kind that wins Nobel Prizes - happens when we have the courage to dream and the discipline to do the math.

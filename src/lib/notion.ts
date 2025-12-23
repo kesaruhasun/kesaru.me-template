@@ -31,10 +31,26 @@ export async function getDatabaseItems() {
         const response = await (notion as any).dataSources.query({
             data_source_id: dataSourceId,
             filter: {
-                property: 'Status',
-                status: {
-                    equals: 'Published',
-                },
+                or: [
+                    {
+                        property: 'Status',
+                        status: {
+                            equals: 'Published',
+                        },
+                    },
+                    {
+                        property: 'Status',
+                        status: {
+                            equals: 'Draft', // Also fetch drafts so we can sync them as 'hidden'
+                        },
+                    },
+                    {
+                        property: 'Status',
+                        status: {
+                            equals: 'Not published', // Covering user's specific status name if needed, or just remove filter entirely?
+                        },
+                    }
+                ]
             },
             sorts: [
                 {

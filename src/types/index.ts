@@ -21,6 +21,7 @@ export type Article = {
   category: string;
   tags: string[];
   imagePlaceholderId: string;
+  status?: string;
   content: string; // Markdown content
 };
 
@@ -31,7 +32,7 @@ export type SkillCategory = {
 
 export type TimelineItem = {
   date: string;
-  title:string;
+  title: string;
   subtitle: string;
   description: string;
 };

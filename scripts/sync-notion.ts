@@ -55,6 +55,10 @@ async function syncArticles() {
     console.log('🚀 Starting content sync from Notion...');
 
     try {
+        // 1. Get existing files to track what needs deletion
+        const existingFiles = new Set(fs.readdirSync(CONTENT_DIR).filter(f => f.endsWith('.md')));
+        const processedFiles = new Set<string>();
+
         const { getDatabaseItems } = await import('../src/lib/notion');
         const items = await getDatabaseItems();
         console.log(`Found ${items.length} published articles.`);
@@ -71,8 +75,9 @@ async function syncArticles() {
             const excerpt = props.Excerpt?.rich_text[0]?.plain_text || '';
             const tags = props.Tags?.multi_select?.map((t: any) => t.name) || [];
             const language = props.Language?.select?.name || 'English';
+            const status = props.Status?.status?.name || 'Draft';
 
-            console.log(`Processing: ${title} (${language})`);
+            console.log(`Processing: ${title} (${language}) - Status: ${status}`);
 
             // Handle Cover Image
             let imagePlaceholderId = '';
@@ -82,19 +87,8 @@ async function syncArticles() {
                 const filename = `${slug}-cover${ext}`;
 
                 try {
-                    // We aren't setting imagePlaceholderId to the path directly because the existing
-                    // code seems to use a lookup ID. For now, let's skip the lookup complexity
-                    // and assume we might need to change how the mapping works, or just write
-                    // the path into frontmatter if we update the article component.
-                    // BUT, looking at existing `articles.ts`: `imagePlaceholderId` is expected.
-                    // For this v1 sync, let's download the image and use the filename (minus ext) as ID,
-                    // OR better, we might need to update the Article type to support direct `coverImage` path.
-                    // Let's stick to the current schema for safety: we'll download it and use the slug as ID?
-                    // Actually, let's add a new field `coverImage` to the frontmatter and update the `Article` type later if needed.
-                    // For now, let's just download it.
-
                     await downloadImage(coverUrl, filename);
-                    imagePlaceholderId = filename; // Use filename (with ext) as ID
+                    imagePlaceholderId = filename;
                 } catch (error) {
                     console.error(`Failed to download cover for ${slug}:`, error);
                 }
@@ -114,6 +108,7 @@ async function syncArticles() {
                 `category: '${category}'`,
                 `tags: [${tags.map((t: string) => `'${t}'`).join(', ')}]`,
                 `imagePlaceholderId: '${imagePlaceholderId}'`,
+                `status: '${status}'`,
                 '---',
                 '',
                 mdString.parent
@@ -122,7 +117,30 @@ async function syncArticles() {
             const filename = language === 'Sinhala' ? `${slug}.si.md` : `${slug}.md`;
             fs.writeFileSync(path.join(CONTENT_DIR, filename), frontmatter);
             console.log(`✅ Saved: ${filename}`);
+
+            // Mark as processed
+            processedFiles.add(filename);
         }
+
+        // 3. Delete files that were not processed
+        // DELETION DISABLED BY USER REQUEST - SAFETY FIRST
+        /*
+        for (const file of existingFiles) {
+            if (!processedFiles.has(file)) {
+                const filePath = path.join(CONTENT_DIR, file);
+                const content = fs.readFileSync(filePath, 'utf-8');
+                
+                // Check for protection flag
+                if (content.includes('keep: true')) {
+                    console.log(`🛡️ Skipping protected file: ${file}`);
+                    continue;
+                }
+
+                console.log(`🗑️ Deleting obsolete file: ${file}`);
+                fs.unlinkSync(filePath);
+            }
+        }
+        */
 
         console.log('✨ Sync complete!');
 

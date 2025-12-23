@@ -1,11 +1,22 @@
 ---
-slug: 'fking-singlish-sri-lankan-english-vocabulary'
+slug: fking-singlish-sri-lankan-english-vocabulary
 title: 'Fking Singlish: Sri Lankan English Vocabulary'
-excerpt: 'An in-depth exploration of "Singlish" – the unique vocabulary, grammar quirks, and cultural nuances that make Sri Lankan English distinct from its British or American counterparts.'
+excerpt: >-
+  An in-depth exploration of "Singlish" – the unique vocabulary, grammar quirks,
+  and cultural nuances that make Sri Lankan English distinct from its British or
+  American counterparts.
 date: '2025-11-09'
-category: 'Culture'
-tags: ['Sri Lanka', 'Language', 'Singlish', 'Vocabulary', 'Culture', 'Travel', 'English']
-imagePlaceholderId: 'fking_singlish_main_image'
+category: Culture
+tags:
+  - Sri Lanka
+  - Language
+  - Singlish
+  - Vocabulary
+  - Culture
+  - Travel
+  - English
+imagePlaceholderId: fking_singlish_main_image
+status: Published
 ---
 
 This article is about 'Singlish.' What's that, you ask? You've heard of American English (US English), Canadian English, British English (UK English), Australian English, and even Indian English. But it's hard to find articles about Sri Lankan English.

@@ -1,11 +1,19 @@
 ---
-slug: 'pigs-can-fly'
-title: 'Pigs can fly'
-excerpt: 'A personal story about identity, conformity, and the fundamental, horizon-breaking truth of the human spirit.'
+slug: pigs-can-fly
+title: Pigs can fly
+excerpt: >-
+  A personal story about identity, conformity, and the fundamental,
+  horizon-breaking truth of the human spirit.
 date: '2024-11-05'
-category: 'Reflections'
-tags: ['Personal', 'Philosophy', 'Identity', 'Creativity', 'Funny Boy']
-imagePlaceholderId: 'pigs-can-fly'
+category: Reflections
+tags:
+  - Personal
+  - Philosophy
+  - Identity
+  - Creativity
+  - Funny Boy
+imagePlaceholderId: pigs-can-fly
+status: Published
 ---
 
 A rather wonderful new website, this, which I only began yesterday. And yet, I find myself possessed by a peculiar urge to write and upload something about *myself* every single day, purely for the sake of consistency. (I am, by the way, a rather good writer.) Today, then, I shall set down my own story. This isn't about my company, but rather about something I believe in with a conviction that is, perhaps, a little startling.

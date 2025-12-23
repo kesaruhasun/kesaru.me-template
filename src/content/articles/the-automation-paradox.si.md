@@ -1,11 +1,19 @@
 ---
-slug: 'the-automation-paradox'
+slug: the-automation-paradox
 title: 'The Automation Paradox: ඇයි අපි වෙනස් වෙන්න බය?'
-excerpt: 'බිස්නස් ලෝකේ ලොකුම සතුරා Complexity එක නෙවෙයි; බය. Automation ගැන ඇත්ත සහ AI වලට බය වෙන්නේ නැතුව ගේම ගහන හැටි.'
+excerpt: >-
+  බිස්නස් ලෝකේ ලොකුම සතුරා Complexity එක නෙවෙයි; බය. Automation ගැන ඇත්ත සහ AI
+  වලට බය වෙන්නේ නැතුව ගේම ගහන හැටි.
 date: '2024-11-10'
-category: 'Technology'
-tags: ['Automation', 'AI', 'Business Strategy', 'Python', 'Fear']
-imagePlaceholderId: 'automation-paradox-cover'
+category: Technology
+tags:
+  - Automation
+  - AI
+  - Business Strategy
+  - Python
+  - Fear
+imagePlaceholderId: automation-paradox-cover
+status: Published
 ---
 
 ## Automation Paradox: ඇයි බිස්නස් ලෝකේ ලොකුම හතුර "බය" වෙන්නේ? 😱

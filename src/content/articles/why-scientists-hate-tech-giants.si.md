@@ -1,11 +1,19 @@
 ---
-slug: 'why-scientists-hate-tech-giants'
-title: 'ඇයි Scientists ලා Tech Giants ලට වෛර කරන්නේ? (Why Scientists Hate Tech Giants)'
-excerpt: 'අපි හිතන්නේ විද්‍යාඥයෝ කියන්නේ දියුණුවට අකමැති "Grumpy" සෙට් එකක් කියලා. ඒත් ඇත්ත කතාව එයාලා බයයි අපි "ගණන් හදන්නේ නැතුව" කන්දෙන් පනිනවට.'
+slug: why-scientists-hate-tech-giants
+title: ඇයි Scientists ලා Tech Giants ලට වෛර කරන්නේ? (Why Scientists Hate Tech Giants)
+excerpt: >-
+  අපි හිතන්නේ විද්‍යාඥයෝ කියන්නේ දියුණුවට අකමැති "Grumpy" සෙට් එකක් කියලා. ඒත්
+  ඇත්ත කතාව එයාලා බයයි අපි "ගණන් හදන්නේ නැතුව" කන්දෙන් පනිනවට.
 date: '2025-12-09'
-category: 'Reflections'
-tags: ['Tech Culture', 'Science', 'Entrepreneurship', 'Demis Hassabis', 'Future']
-imagePlaceholderId: 'why-scientists-hate-tech-giants'
+category: Reflections
+tags:
+  - Tech Culture
+  - Science
+  - Entrepreneurship
+  - Demis Hassabis
+  - Future
+imagePlaceholderId: why-scientists-hate-tech-giants
+status: Published
 ---
 
 > "ඇත්ත දියුණුව—අර නොබෙල් ත්‍යාග වගේ දිනන දියුණුව (True Progress)—ඇති වෙන්නේ, අපිට හීන දකින්න ධෛර්යය (Courage to dream) සහ ඒ හීන වල ගණන් හිලව් හදන්න විනයක් (Discipline to do the math) තියෙනකොට විතරයි."

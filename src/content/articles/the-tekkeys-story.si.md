@@ -1,11 +1,19 @@
 ---
-slug: 'the-tekkeys-story'
+slug: the-tekkeys-story
 title: 'The Tekkeys Story: දෙවිවරුන් මවන දෙවිවරුන්ගේ කතාව'
-excerpt: 'Tekkeys හැදුනේ ඇයි? අපේ mission එක මොකක්ද? සහ අපි කොහොමද Automation කියන ආගමේ පූජකයෝ වෙන්නේ කියන කතාව.'
+excerpt: >-
+  Tekkeys හැදුනේ ඇයි? අපේ mission එක මොකක්ද? සහ අපි කොහොමද Automation කියන ආගමේ
+  පූජකයෝ වෙන්නේ කියන කතාව.
 date: '2024-11-01'
-category: 'Ventures'
-tags: ['Tekkeys', 'AI', 'Automation', 'Startups', 'AutoPost']
-imagePlaceholderId: 'tekkeys-cover'
+category: Ventures
+tags:
+  - Tekkeys
+  - AI
+  - Automation
+  - Startups
+  - AutoPost
+imagePlaceholderId: tekkeys-cover
+status: Published
 ---
 
 ## මූලාරම්භය සහ අපේ පිස්සුව (The Origin and Core Mission) 🚀
