@@ -41,17 +41,17 @@ export function getAllArticlesSorted() {
 
 export function getAllArticleSlugs() {
   const fileNames = fs.readdirSync(articlesDirectory);
-  const paths: { params: { slug: string[] } }[] = [];
+  const paths: { slug: string[] }[] = [];
 
   fileNames.forEach((fileName) => {
     if (fileName.endsWith('.si.md')) {
       // For Sinhala files, create path like /slug/sin
       const slug = fileName.replace(/\.si\.md$/, '');
-      paths.push({ params: { slug: [slug, 'sin'] } });
+      paths.push({ slug: [slug, 'sin'] });
     } else {
       // For English files, create path like /slug
       const slug = fileName.replace(/\.md$/, '');
-      paths.push({ params: { slug: [slug] } });
+      paths.push({ slug: [slug] });
     }
   });
 
@@ -62,7 +62,7 @@ export async function getArticleData(slug: string, lang: 'en' | 'si' = 'en'): Pr
   const slugWithExt = lang === 'si' ? `${slug}.si.md` : `${slug}.md`;
   const fullPath = path.join(articlesDirectory, slugWithExt);
   const sinhalaPath = path.join(articlesDirectory, `${slug}.si.md`);
-  
+
   if (!fs.existsSync(fullPath)) {
     return null;
   }
