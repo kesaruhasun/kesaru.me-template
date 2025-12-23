@@ -12,7 +12,7 @@ export const notion = new Client({
     auth: process.env.NOTION_TOKEN,
 });
 
-export const databaseId = process.env.NOTION_DATABASE_ID;
+export const databaseId = process.env.NOTION_DATABASE_ID.split('?')[0];
 
 export async function getDatabaseItems() {
     try {
