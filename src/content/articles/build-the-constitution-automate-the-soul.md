@@ -13,7 +13,7 @@ tags:
   - Growth
   - Feedback-Loops
 imagePlaceholderId: build-the-constitution-automate-the-soul-cover.webp
-status: Published
+status: Not Published
 ---
 
 
