@@ -46,3 +46,25 @@ jobs:
           projectId: studio-4507276165-c89c1
         env:
           FIREBASE_CLI_EXPERIMENTS: webframeworks
+
+      - name: Notify via Telegram
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          STATUS="${{ job.status }}"
+          if [ "$STATUS" == "success" ]; then
+            MESSAGE="✅ *Deployment Successful!* Your site is live."
+          else
+            MESSAGE="❌ *Deployment Failed.* Check GitHub Actions logs."
+          fi
+          
+          if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
+            curl -s -X POST https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage \
+              -d chat_id=$TELEGRAM_CHAT_ID \
+              -d parse_mode="Markdown" \
+              -d text="$MESSAGE"
+          else
+            echo "Telegram secrets not set, skipping notification."
+          fi
