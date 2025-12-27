@@ -40,14 +40,14 @@ const NavLink = ({ href, label }: { href: string, label: string }) => {
 };
 
 export function Header() {
-    const { toast } = useToast();
+  const { toast } = useToast();
 
-    const handleTerminalModeClick = () => {
-        toast({
-            title: "Under Development",
-            description: "The terminal mode website is currently under development with more features.",
-        });
-    };
+  const handleTerminalModeClick = () => {
+    toast({
+      title: "Under Development",
+      description: "The terminal mode website is currently under development with more features.",
+    });
+  };
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -55,18 +55,19 @@ export function Header() {
         <div className="flex items-center gap-6">
           <Logo />
         </div>
-        
+
         <nav className="hidden md:flex items-center gap-4">
-            <NavLink href="/" label="Home" />
-            <NavLink href="/ventures" label="Projects" />
-            <NavLink href="/chronicles" label="Blog" />
-            <NavLink href="/about" label="About" />
+          <NavLink href="/" label="Home" />
+          <NavLink href="/ventures" label="Projects" />
+          <NavLink href="/chronicles" label="Blog" />
+          <NavLink href="/jokes" label="Jokes" />
+          <NavLink href="/about" label="About" />
         </nav>
 
         <div className="flex items-center gap-4">
-            <Button variant="outline" size="icon" onClick={handleTerminalModeClick}>
-                <CodeXml className="h-5 w-5" />
-            </Button>
+          <Button variant="outline" size="icon" onClick={handleTerminalModeClick}>
+            <CodeXml className="h-5 w-5" />
+          </Button>
           <div className="md:hidden">
             <Sheet>
               <SheetTrigger asChild>

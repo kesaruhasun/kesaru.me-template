@@ -8,6 +8,7 @@ import { ShareButton } from '@/components/share-button';
 import { getArticleData, getAllArticleSlugs } from '@/lib/articles';
 import { LanguageToggle } from '@/components/language-toggle';
 import { cn } from '@/lib/utils';
+import { CommentSection } from '@/components/jokes/CommentSection';
 
 type ArticlePageProps = {
   params: Promise<{
@@ -144,6 +145,11 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
         )}
         dangerouslySetInnerHTML={{ __html: article.content }}
       />
+
+      <div className="mt-16 mb-20">
+        <h3 className="text-xl font-headline font-bold mb-4 text-foreground">Comments</h3>
+        <CommentSection contentId={slug} collectionName="articles" title={article.title} variant="article" />
+      </div>
     </article>
   );
 }

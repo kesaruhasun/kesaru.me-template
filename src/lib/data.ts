@@ -6,6 +6,7 @@ export const NAV_LINKS: NavLink[] = [
   { href: '/', label: 'Home' },
   { href: '/ventures', label: 'Projects' },
   { href: '/chronicles', label: 'Blog' },
+  { href: '/jokes', label: 'Jokes' },
   { href: '/about', label: 'About' },
   { href: '/beacon', label: 'Contact' },
 ];
@@ -59,7 +60,7 @@ export const EXPERIENCE: TimelineItem[] = [
     subtitle: 'Remote',
     description: 'Focusing on UI modifications and building applications like barcode readers. I also work on personal projects, such as a fully automated system for social media content creation and posting, where AI handles everything from research to posting with my final consent.',
   },
-   {
+  {
     date: 'Apr 2024 - May 2025',
     title: 'IT Support Executive',
     subtitle: 'NameBirth (Pvt) Ltd (<a href="https://register.lk" target="_blank" rel="noopener noreferrer">register.lk</a>)',
@@ -68,7 +69,7 @@ export const EXPERIENCE: TimelineItem[] = [
 ];
 
 export const EDUCATION: TimelineItem[] = [
-    {
+  {
     date: 'Ongoing',
     title: 'BSc (Hons) in Information Technology - AI Specialization',
     subtitle: '<a href="https://www.sliit.lk/about/campuses-centers/kandy-uni/" target="_blank" rel="noopener noreferrer">SLIIT, Kandy</a>',
@@ -89,10 +90,10 @@ export const EDUCATION: TimelineItem[] = [
 ];
 
 export const SOCIAL_LINKS: SocialLink[] = [
-    { name: 'GitHub', url: 'https://github.com/kesaruhasun', icon: Github },
-    { name: 'X (Twitter)', url: 'https://x.com/KesaruHasun', icon: Twitter },
-    { name: 'LinkedIn', url: 'https://www.linkedin.com/in/kesaruhasun/', icon: Linkedin },
-    { name: 'Facebook', url: 'https://www.facebook.com/kesaruhasun', icon: Facebook },
-    { name: 'Instagram', url: 'https://www.instagram.com/kesaruhasun/', icon: Instagram },
-    { name: 'Dev.to', url: 'https://dev.to/kesaru_hasun', icon: Code },
+  { name: 'GitHub', url: 'https://github.com/kesaruhasun', icon: Github },
+  { name: 'X (Twitter)', url: 'https://x.com/KesaruHasun', icon: Twitter },
+  { name: 'LinkedIn', url: 'https://www.linkedin.com/in/kesaruhasun/', icon: Linkedin },
+  { name: 'Facebook', url: 'https://www.facebook.com/kesaruhasun', icon: Facebook },
+  { name: 'Instagram', url: 'https://www.instagram.com/kesaruhasun/', icon: Instagram },
+  { name: 'Dev.to', url: 'https://dev.to/kesaru_hasun', icon: Code },
 ];
