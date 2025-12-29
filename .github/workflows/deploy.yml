@@ -32,6 +32,7 @@ jobs:
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+          NOTION_JOKES_DATABASE_ID: ${{ secrets.NOTION_JOKES_DATABASE_ID }}
         run: npm run sync
 
       - name: Create .env file

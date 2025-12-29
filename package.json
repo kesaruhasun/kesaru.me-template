@@ -10,7 +10,7 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "sync": "tsx scripts/sync-notion.ts",
+    "sync": "tsx scripts/sync-notion.ts && tsx scripts/sync-jokes.ts",
     "sync:jokes": "tsx scripts/sync-jokes.ts"
   },
   "dependencies": {
