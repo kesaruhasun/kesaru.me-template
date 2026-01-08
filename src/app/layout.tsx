@@ -1,3 +1,4 @@
+
 import type { Metadata } from 'next';
 import { GoogleAnalytics } from '@next/third-parties/google';
 import './globals.css';
@@ -6,6 +7,7 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { Inter, Source_Code_Pro } from 'next/font/google';
 import { cn } from '@/lib/utils';
+import { siteConfig } from '@/config/site';
 
 
 const fontBody = Inter({
@@ -19,8 +21,8 @@ const fontHeadline = Source_Code_Pro({
 });
 
 export const metadata: Metadata = {
-  title: 'Kesaru - The Variable',
-  description: 'The personal portfolio of Kesaru.',
+  title: siteConfig.name,
+  description: siteConfig.description,
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },

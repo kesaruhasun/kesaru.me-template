@@ -11,6 +11,7 @@ import { getAllArticlesSorted } from '@/lib/articles';
 import { getLatestJokes } from '@/lib/jokes';
 import { MotionSection } from "@/components/ui/motion-section";
 import type { Article } from '@/types';
+import { siteConfig } from '@/config/site';
 
 export default async function Home() {
     const latestVentures = PROJECTS.slice(0, 3);
@@ -21,9 +22,9 @@ export default async function Home() {
         <div className="space-y-16">
             <MotionSection className="text-center py-20">
                 <div>
-                    <h1 className="text-5xl md:text-7xl font-bold font-headline tracking-tight text-white">Kesaru</h1>
+                    <h1 className="text-5xl md:text-7xl font-bold font-headline tracking-tight text-white">{siteConfig.name}</h1>
                     <p className="mt-4 text-lg md:text-xl text-primary/90">
-                        <TypingAnimation text="Code, Create, Innovate" />
+                        <TypingAnimation text={siteConfig.headline} />
                     </p>
                     <div className="mt-8 flex justify-center gap-4">
                         {SOCIAL_LINKS.map((social) => (
@@ -34,7 +35,7 @@ export default async function Home() {
                             </Button>
                         ))}
                         <Button variant="outline" size="icon" asChild className="bg-white/10 border-white/20 text-white hover:bg-white/20">
-                            <a href="mailto:contact@kesaru.dev">
+                            <a href={`mailto:${siteConfig.email}`}>
                                 <Mail className="h-5 w-5" />
                             </a>
                         </Button>

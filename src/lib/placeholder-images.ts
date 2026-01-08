@@ -27,8 +27,8 @@ export function getPlaceholderImage(id: string): ImagePlaceholder {
         return {
             id: 'not-found',
             description: 'Placeholder image not found',
-            imageUrl: 'https://picsum.photos/seed/error/600/400',
-            imageHint: 'error broken',
+            imageUrl: '/images/placeholder.svg',
+            imageHint: 'placeholder',
         };
     }
     return image;

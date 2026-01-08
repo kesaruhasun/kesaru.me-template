@@ -1,6 +1,7 @@
 
 import type { NavLink, Project, SkillCategory, TimelineItem, SocialLink } from '@/types';
 import { Github, Twitter, Linkedin, Instagram, Facebook, Code } from 'lucide-react';
+import { siteConfig } from '@/config/site';
 
 export const NAV_LINKS: NavLink[] = [
   { href: '/', label: 'Home' },
@@ -13,87 +14,67 @@ export const NAV_LINKS: NavLink[] = [
 
 export const PROJECTS: Project[] = [
   {
-    id: 'tekkeys-v1',
-    title: 'Tekkeys: Building the Future, Guiding the Present',
-    description: 'A dual-mission company focused on building specialized AI Agentic Systems and operating as an AI Automation Agency to help businesses integrate advanced solutions.',
-    technologies: ['AI', 'Automation', 'Consulting'],
-    link: 'https://tekkeys.com',
-    articleLink: '/chronicles/the-tekkeys-story',
-    imagePlaceholderId: 'tekkeys-cover',
+    id: 'project-1',
+    title: 'Project Title 1',
+    description: 'A brief description of your first project. Highlight the problem it solves and the impact it makes.',
+    technologies: ['React', 'Next.js', 'Typescript'],
+    link: 'https://github.com',
+    articleLink: '/chronicles/hello-world',
+    imagePlaceholderId: 'project-1',
   },
   {
-    id: 'autopost-v1',
-    title: 'AutoPost: The First God in the Pantheon',
-    description: 'An end-to-end AI Agentic System that automates the entire content workflow, from raw idea to multi-platform deployment, with a focus on Low-Resource Languages.',
-    technologies: ['AI Agent', 'Multimodal AI', 'Automation'],
-    link: 'https://autopost.tekkeys.com',
-    articleLink: '/chronicles/autopost-the-first-god',
-    imagePlaceholderId: 'autopost-cover',
+    id: 'project-2',
+    title: 'Project Title 2',
+    description: 'A brief description of your second project. Describe the key features and technologies used.',
+    technologies: ['AI', 'Python', 'FastAPI'],
+    link: 'https://github.com',
+    articleLink: '/chronicles/hello-world',
+    imagePlaceholderId: 'project-2',
   },
 ];
 
 export const SKILLS: SkillCategory[] = [
   {
     title: 'Languages',
-    skills: ['Python', 'Java', 'JavaScript', 'TypeScript', 'PHP', 'HTML/CSS'],
+    skills: ['JavaScript', 'TypeScript', 'Python', 'Java', 'SQL'],
   },
   {
     title: 'Frameworks & Tools',
-    skills: ['React', 'Node.js', 'Next.js', 'MERN Stack', 'Selenium', 'Git & GitHub'],
+    skills: ['React', 'Next.js', 'Node.js', 'Git', 'Docker'],
   },
   {
-    title: 'Expertise',
-    skills: ['GenAI', 'Machine Learning', 'Automation', 'Problem Solving', 'Linux/Terminal', 'DevOps'],
+    title: 'Capabilities',
+    skills: ['Frontend Development', 'Backend Development', 'API Design', 'System Architecture'],
   },
 ];
 
 export const EXPERIENCE: TimelineItem[] = [
   {
-    date: 'Aug 2025 - Present',
-    title: 'Co-founder / CEO / Chief AI Officer',
-    subtitle: '<a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a> (Pvt) Ltd',
-    description: 'The role of Kesaru Hasun is to drive the executive and strategic vision for <a href="https://tekkeys.com" target="_blank" rel="noopener noreferrer">Tekkeys</a>, securing its foundational credibility and partnerships while directing the development and monetization of the specialized <a href="https://autopost.tekkeys.com" target="_blank" rel="noopener noreferrer">AutoPost AI Agentic System</a>.',
+    date: '2024 - Present',
+    title: 'Senior Developer',
+    subtitle: '<a href="#" target="_blank" rel="noopener noreferrer">Tech Company</a>',
+    description: 'Lead developer for core products, managing a team of 5 engineers and overseeing architectural decisions.',
   },
   {
-    date: 'May 2024 - Aug 2025',
-    title: 'Freelance Software Developer',
-    subtitle: 'Remote',
-    description: 'Focusing on UI modifications and building applications like barcode readers. I also work on personal projects, such as a fully automated system for social media content creation and posting, where AI handles everything from research to posting with my final consent.',
-  },
-  {
-    date: 'Apr 2024 - May 2025',
-    title: 'IT Support Executive',
-    subtitle: 'NameBirth (Pvt) Ltd (<a href="https://register.lk" target="_blank" rel="noopener noreferrer">register.lk</a>)',
-    description: 'Provided on-site IT support, managed technical issues, and contributed to maintaining the company\'s infrastructure at <a href="https://register.lk" target="_blank" rel="noopener noreferrer">register.lk</a>.',
+    date: '2022 - 2024',
+    title: 'Software Engineer',
+    subtitle: 'Startup Inc',
+    description: 'Built and maintained full-stack features for the main product. Improved system performance by 30%.',
   },
 ];
 
 export const EDUCATION: TimelineItem[] = [
   {
-    date: 'Ongoing',
-    title: 'BSc (Hons) in Information Technology - AI Specialization',
-    subtitle: '<a href="https://www.sliit.lk/about/campuses-centers/kandy-uni/" target="_blank" rel="noopener noreferrer">SLIIT, Kandy</a>',
-    description: 'Currently an undergraduate student continuing my studies in Artificial Intelligence at <a href="https://www.sliit.lk/about/campuses-centers/kandy-uni/" target="_blank" rel="noopener noreferrer">SLIIT Kandy uni</a>.',
-  },
-  {
-    date: 'First Year',
-    title: 'BSc (Hons) in Information Technology - AI Specialization',
-    subtitle: '<a href="https://www.sliit.lk/" target="_blank" rel="noopener noreferrer">SLIIT, Malabe</a>',
-    description: 'Completed the first year of my degree at <a href="https://www.sliit.lk/" target="_blank" rel="noopener noreferrer">SLIIT</a>, building a foundational understanding of AI and computer science.',
-  },
-  {
-    date: 'Grade 6-13',
-    title: 'GCE A/Levels - Physical Science Stream',
-    subtitle: 'Mahinda Rajapaksha College, Homagama',
-    description: 'Completed my secondary education, focusing on mathematics and physical sciences.',
+    date: '2018 - 2022',
+    title: 'BSc in Computer Science',
+    subtitle: 'University Name',
+    description: 'Graduated with First Class Honours. Specialized in Artificial Intelligence and Software Engineering.',
   },
 ];
 
 export const SOCIAL_LINKS: SocialLink[] = [
-  { name: 'GitHub', url: 'https://github.com/kesaruhasun', icon: Github },
-  { name: 'X (Twitter)', url: 'https://x.com/KesaruHasun', icon: Twitter },
-  { name: 'LinkedIn', url: 'https://www.linkedin.com/in/kesaruhasun/', icon: Linkedin },
-  { name: 'Facebook', url: 'https://www.facebook.com/kesaruhasun', icon: Facebook },
-  { name: 'Instagram', url: 'https://www.instagram.com/kesaruhasun/', icon: Instagram },
-  { name: 'Dev.to', url: 'https://dev.to/kesaru_hasun', icon: Code },
+  { name: 'GitHub', url: siteConfig.links.github, icon: Github },
+  { name: 'X (Twitter)', url: siteConfig.links.twitter, icon: Twitter },
+  { name: 'LinkedIn', url: siteConfig.links.linkedin, icon: Linkedin },
+  { name: 'Instagram', url: siteConfig.links.instagram, icon: Instagram },
 ];

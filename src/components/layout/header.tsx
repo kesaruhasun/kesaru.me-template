@@ -8,6 +8,7 @@ import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { useToast } from '@/hooks/use-toast';
+import { siteConfig } from '@/config/site';
 
 const Logo = () => (
   <Link href="/" className="flex items-center gap-2 group">
@@ -15,7 +16,7 @@ const Logo = () => (
       <Code className="h-5 w-5" />
     </div>
     <span className="text-xl font-bold tracking-tight text-foreground group-hover:text-primary transition-colors font-headline">
-      Kesaru
+      {siteConfig.name}
     </span>
   </Link>
 );

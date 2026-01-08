@@ -1,26 +1,12 @@
 [
   {
-    "id": "2d67acee-6c90-80e5-b302-db4ea7dbc19a",
-    "setup": "Greeks and Romans",
-    "punchline": "🇬🇷 The Greek says: \"We built the Parthenon.\" 🏛️\n\n🇮🇹 The Italian says: \"We built the Colosseum.\" 🏟️\n\n\n\n🇬🇷 The Greek says: \"We came up with advanced Mathematics.\" 📐\n\n🇮🇹 The Italian says: \"We made the Roman Empire.\" ⚔️\n\n\n\n🇬🇷 The Greek, getting frustrated, finally realizes how he can win the argument: \"We invented sex.\" 🛌\n\n🇮🇹 The Italian replies: \"True, true, I can't argue with that... but we thought of having it with women.\" 👯‍♀️",
+    "id": "joke-1",
+    "setup": "Why did the developer go broke?",
+    "punchline": "Because he used up all his cache.",
+    "date": "2024-01-01",
     "tags": [
-      "Greek",
-      "History",
-      "Funny",
-      "Ancient Achievements",
-      "Humorous Rivalry"
-    ],
-    "date": "2025-12-27T18:00:00.000Z"
-  },
-  {
-    "id": "2d67acee-6c90-8050-8547-ea497b65bc3d",
-    "setup": "Restaurant ",
-    "punchline": "Recently a restaurent  opened  around here, it’s name is is Karma. It doesn’t have a menu. You will get only what you deserve",
-    "tags": [
-      "Greek",
-      "Restaurent",
-      "Culinary Experience"
-    ],
-    "date": "2025-12-27T14:17:00.000Z"
+      "Tech",
+      "Pun"
+    ]
   }
 ]
